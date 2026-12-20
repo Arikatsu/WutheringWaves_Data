@@ -1,0 +1,93 @@
+[
+  {
+    "Id": 1,
+    "Duration": 4800,
+    "UnlockCondition": 0,
+    "SmallIcon": "T_IconWeather02",
+    "BigIcon": "T_WeatherIcon02",
+    "ListBg": "T_WeatherList02",
+    "ProgressBarColor": "#8FDEAB",
+    "NextSeasonWeights": [
+      {
+        "Key": 0,
+        "Value": 1
+      },
+      {
+        "Key": 2,
+        "Value": 99999
+      }
+    ],
+    "TransitionCurves": [
+      {
+        "Key": 0,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_1_0.CV_1_0"
+      },
+      {
+        "Key": 2,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_1_2.CV_1_2"
+      }
+    ],
+    "Name": "SeasonControl_SeasonName_Rain",
+    "Description": "SeasonControl_SeasonDesc_Rain",
+    "SortId": 2,
+    "MpcValue": 1
+  },
+  {
+    "Id": 2,
+    "Duration": 2000,
+    "UnlockCondition": 1002701,
+    "SmallIcon": "T_IconWeather01",
+    "BigIcon": "T_WeatherIcon01",
+    "ListBg": "T_WeatherList01",
+    "ProgressBarColor": "#7ABBEE",
+    "NextSeasonWeights": [
+      {
+        "Key": 0,
+        "Value": 100
+      }
+    ],
+    "TransitionCurves": [
+      {
+        "Key": 0,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_2_0.CV_2_0"
+      },
+      {
+        "Key": 1,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_2_1.CV_2_1"
+      }
+    ],
+    "Name": "SeasonControl_SeasonName_Storm",
+    "Description": "SeasonControl_SeasonDesc_Storm",
+    "SortId": 3,
+    "MpcValue": 2
+  },
+  {
+    "Id": 0,
+    "Duration": 4800,
+    "UnlockCondition": 0,
+    "SmallIcon": "T_IconWeather03",
+    "BigIcon": "T_WeatherIcon03",
+    "ListBg": "T_WeatherList03",
+    "ProgressBarColor": "#F6D98B",
+    "NextSeasonWeights": [
+      {
+        "Key": 1,
+        "Value": 100
+      }
+    ],
+    "TransitionCurves": [
+      {
+        "Key": 1,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_0_1.CV_0_1"
+      },
+      {
+        "Key": 2,
+        "Value": "/Game/Aki/Data/Level/AberrantWeather/CV_0_2.CV_0_2"
+      }
+    ],
+    "Name": "SeasonControl_SeasonName_Dry",
+    "Description": "SeasonControl_SeasonDesc_Dry",
+    "SortId": 1,
+    "MpcValue": 0
+  }
+]

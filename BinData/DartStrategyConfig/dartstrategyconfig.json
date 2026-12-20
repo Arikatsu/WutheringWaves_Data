@@ -1,0 +1,335 @@
+[
+  {
+    "Id": 50001,
+    "Desc": "简单策略",
+    "Config": {
+      "ThrowStrategy": {
+        "NormalZones": [
+          {
+            "Type": "CenterBull"
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 16
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 15
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 14
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 13
+          }
+        ],
+        "CatchUpZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 16
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 18
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 17
+          },
+          {
+            "Type": "CenterBull"
+          }
+        ],
+        "FinalRoundZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 16
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 18
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 17
+          },
+          {
+            "Type": "CenterBull"
+          }
+        ],
+        "Error": {
+          "Probability": 40,
+          "Zones": [
+            {
+              "Type": "TripleScore",
+              "Score": 12
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 11
+            },
+            {
+              "Type": "DoubleScore",
+              "Score": 20
+            },
+            {
+              "Type": "DoubleScore",
+              "Score": 19
+            },
+            {
+              "Type": "DoubleScore",
+              "Score": 18
+            },
+            {
+              "Type": "DoubleScore",
+              "Score": 17
+            }
+          ]
+        }
+      },
+      "HitJudge": {
+        "Precise": {
+          "Probability": 7
+        },
+        "Scatter": {
+          "Probability": 88,
+          "Range": 50
+        },
+        "Miss": {
+          "Probability": 5,
+          "Range": 30
+        }
+      }
+    }
+  },
+  {
+    "Id": 750001,
+    "Desc": "普通策略",
+    "Config": {
+      "ThrowStrategy": {
+        "NormalZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 18
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 17
+          },
+          {
+            "Type": "CenterBull"
+          }
+        ],
+        "CatchUpZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          }
+        ],
+        "FinalRoundZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 18
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 17
+          }
+        ],
+        "Error": {
+          "Probability": 25,
+          "Zones": [
+            {
+              "Type": "TripleScore",
+              "Score": 17
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 16
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 15
+            },
+            {
+              "Type": "CenterBull"
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 14
+            }
+          ]
+        }
+      },
+      "HitJudge": {
+        "Precise": {
+          "Probability": 50
+        },
+        "Scatter": {
+          "Probability": 30,
+          "Range": 50
+        },
+        "Miss": {
+          "Probability": 20,
+          "Range": 30
+        }
+      }
+    }
+  },
+  {
+    "Id": 750002,
+    "Desc": "困难策略",
+    "Config": {
+      "ThrowStrategy": {
+        "NormalZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 18
+          }
+        ],
+        "CatchUpZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          }
+        ],
+        "FinalRoundZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          }
+        ],
+        "Error": {
+          "Probability": 5,
+          "Zones": [
+            {
+              "Type": "TripleScore",
+              "Score": 18
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 17
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 16
+            },
+            {
+              "Type": "CenterBull"
+            }
+          ]
+        }
+      },
+      "HitJudge": {
+        "Precise": {
+          "Probability": 70
+        },
+        "Scatter": {
+          "Probability": 20,
+          "Range": 40
+        },
+        "Miss": {
+          "Probability": 10,
+          "Range": 30
+        }
+      }
+    }
+  },
+  {
+    "Id": 750003,
+    "Desc": "大师策略",
+    "Config": {
+      "ThrowStrategy": {
+        "NormalZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          },
+          {
+            "Type": "TripleScore",
+            "Score": 19
+          }
+        ],
+        "CatchUpZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          }
+        ],
+        "FinalRoundZones": [
+          {
+            "Type": "TripleScore",
+            "Score": 20
+          }
+        ],
+        "Error": {
+          "Probability": 1,
+          "Zones": [
+            {
+              "Type": "TripleScore",
+              "Score": 18
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 17
+            },
+            {
+              "Type": "TripleScore",
+              "Score": 16
+            },
+            {
+              "Type": "CenterBull"
+            }
+          ]
+        }
+      },
+      "HitJudge": {
+        "Precise": {
+          "Probability": 80
+        },
+        "Scatter": {
+          "Probability": 15,
+          "Range": 30
+        },
+        "Miss": {
+          "Probability": 5,
+          "Range": 30
+        }
+      }
+    }
+  }
+]

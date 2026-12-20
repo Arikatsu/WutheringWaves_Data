@@ -2,6 +2,6 @@
 
 > Client region: Global</br>
 > Status: Release</br>
-> Game Version: 3.8.0</br>
-> Resource Version: 3.8.9</br>
-> Changelist: 9436312
+> Game Version: 4.0.0</br>
+> Resource Version: 4.0.6</br>
+> Changelist: 9965775

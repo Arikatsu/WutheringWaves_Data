@@ -95863,9 +95863,6 @@
         "e_8_915800061",
         "e_8_915800062",
         "e_8_915800063",
-        "e_8_150750764",
-        "e_8_150750765",
-        "e_8_150750766",
         "e_8_915800115",
         "e_8_915800116",
         "e_8_915800078",
@@ -95946,9 +95943,6 @@
         "e_8_158800640",
         "e_8_915800089",
         "e_8_866800000",
-        "e_8_150750764",
-        "e_8_150750765",
-        "e_8_150750766",
         "e_8_164750288",
         "e_8_693751143",
         "l_8_923800005",
@@ -127111,6 +127105,380 @@
       "WeakReference": [
         "q_139000027"
       ]
+    }
+  },
+  {
+    "QuestId": 244750001,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 244750001,
+      "DungeonId": 8,
+      "Type": 7,
+      "RegionId": 1,
+      "Key": "4.0道馆引导任务",
+      "TidName": "Quest_244750001_QuestName_244_2",
+      "TidDesc": "Quest_244750001_QuestDesc_244_2",
+      "RewardId": 44001,
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": [
+          {
+            "Type": "ExploreLevel",
+            "ExploreLevel": 27
+          }
+        ]
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "Reference": [
+        "e_8_244750001",
+        "e_8_150750906",
+        "e_8_150751027",
+        "f_244750001_2",
+        "f_244750001_3"
+      ],
+      "WeakReference": [],
+      "FinishActions": [
+        {
+          "Name": "CommonTip",
+          "Params": {
+            "TipOption": {
+              "QuestType": "Guide",
+              "TipTextKey": "QuestFinishCommonTips",
+              "Type": 30
+            }
+          },
+          "ActionGuid": "2b452155675f4db0aff136fe57cd44f6",
+          "Timeout": 10,
+          "ActionId": 3000001
+        }
+      ]
+    }
+  },
+  {
+    "QuestId": 298750001,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 298750001,
+      "DungeonId": 8,
+      "Type": 10,
+      "RegionId": 1,
+      "RoleId": "anke",
+      "Key": "4.0骰子玩法引导任务",
+      "TidName": "Quest_298750001_QuestName_298_1",
+      "TidDesc": "Quest_298750001_QuestDesc_298_1",
+      "RewardId": 1001,
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": [
+          {
+            "Type": "PreQuest",
+            "PreQuest": 298750006
+          }
+        ],
+        "Type": 1
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "FinishActions": [
+        {
+          "Name": "CommonTip",
+          "Params": {
+            "TipOption": {
+              "Type": 30,
+              "QuestType": "Activity",
+              "TipTextKey": "QuestFinishCommonTips"
+            }
+          },
+          "ActionGuid": "dca6ee068f6c4c739d4be986593186d6",
+          "Timeout": 10,
+          "ActionId": 3000001
+        }
+      ],
+      "Reference": [
+        "e_8_298750451",
+        "e_8_298750417",
+        "e_8_298750447",
+        "e_8_298750450",
+        "e_8_298750449",
+        "q_298750006",
+        "f_298750000_3",
+        "f_298750000_2"
+      ],
+      "WeakReference": [
+        "q_298750006"
+      ],
+      "Children": [
+        "e_8_298750447",
+        "e_8_298750450"
+      ]
+    }
+  },
+  {
+    "QuestId": 298750002,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 298750002,
+      "DungeonId": 8,
+      "Type": 10,
+      "RegionId": 1,
+      "RoleId": "anke",
+      "Key": "4.0骰子玩法后日谈",
+      "TidName": "Quest_298750002_QuestName_298_1",
+      "TidDesc": "Quest_298750002_QuestDesc_298_1",
+      "RewardId": 1001,
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": [
+          {
+            "Type": "PreQuest",
+            "PreQuest": 298750005
+          }
+        ]
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "FinishActions": [
+        {
+          "Name": "CommonTip",
+          "Params": {
+            "TipOption": {
+              "Type": 30,
+              "QuestType": "Activity",
+              "TipTextKey": "QuestFinishCommonTips"
+            }
+          },
+          "ActionGuid": "4608f2d009c54867b40c8dc60d130fae",
+          "Timeout": 10,
+          "ActionId": 3000002
+        }
+      ],
+      "Reference": [
+        "q_298750005"
+      ],
+      "WeakReference": [
+        "q_298750005"
+      ]
+    }
+  },
+  {
+    "QuestId": 298750003,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 298750003,
+      "DungeonId": 8,
+      "Type": 11,
+      "RegionId": 1,
+      "RoleId": "anke",
+      "Key": "4.0骰子玩法_唤醒NPC与棋盘",
+      "TidName": "Quest_298750003_QuestName_298_1",
+      "TidDesc": "Quest_298750003_QuestDesc_298_1",
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": [],
+        "Type": 1
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "FinishActions": [
+        {
+          "Name": "CommonTip",
+          "Params": {
+            "TipOption": {
+              "Type": 30,
+              "QuestType": "Activity",
+              "TipTextKey": "QuestFinishCommonTips"
+            }
+          },
+          "ActionGuid": "bac0359060204dc29d6ab6658ccf1c73",
+          "Timeout": 10,
+          "ActionId": 3000003
+        }
+      ],
+      "Children": [
+        "e_8_298750373",
+        "e_8_298750374",
+        "e_8_298750375",
+        "e_8_298750376",
+        "e_8_298750378",
+        "e_8_298750379",
+        "e_8_298750380",
+        "e_8_298750381",
+        "e_8_298750382",
+        "e_8_298750383",
+        "e_8_298750384",
+        "e_8_298750385",
+        "e_8_298750386",
+        "e_8_298750387",
+        "e_8_298750388",
+        "e_8_298750389",
+        "e_8_298750390",
+        "e_8_298750391",
+        "e_8_298750393",
+        "e_8_298750394",
+        "e_8_298750395",
+        "e_8_298750396",
+        "e_8_298750397",
+        "e_8_298750398",
+        "e_8_298750399",
+        "e_8_298750400",
+        "e_8_298750401",
+        "e_8_298750402",
+        "e_8_298750403",
+        "e_8_298750404",
+        "e_8_298750405",
+        "e_8_298750406",
+        "e_8_298750407",
+        "e_8_298750408",
+        "e_8_298750409",
+        "e_8_298750410",
+        "e_8_298750411",
+        "e_8_298750412",
+        "e_8_298750413",
+        "e_8_298750414",
+        "e_8_298750415",
+        "e_8_298750416",
+        "e_8_298750417",
+        "e_8_298750418",
+        "e_8_298750419",
+        "e_8_298750420",
+        "e_8_298750421",
+        "e_8_298750422"
+      ],
+      "Reference": [
+        "e_8_298750373",
+        "e_8_298750374",
+        "e_8_298750375",
+        "e_8_298750376",
+        "e_8_298750378",
+        "e_8_298750379",
+        "e_8_298750380",
+        "e_8_298750381",
+        "e_8_298750382",
+        "e_8_298750383",
+        "e_8_298750384",
+        "e_8_298750385",
+        "e_8_298750386",
+        "e_8_298750387",
+        "e_8_298750388",
+        "e_8_298750389",
+        "e_8_298750390",
+        "e_8_298750391",
+        "e_8_298750393",
+        "e_8_298750394",
+        "e_8_298750395",
+        "e_8_298750396",
+        "e_8_298750397",
+        "e_8_298750398",
+        "e_8_298750399",
+        "e_8_298750400",
+        "e_8_298750401",
+        "e_8_298750402",
+        "e_8_298750403",
+        "e_8_298750404",
+        "e_8_298750405",
+        "e_8_298750406",
+        "e_8_298750407",
+        "e_8_298750408",
+        "e_8_298750409",
+        "e_8_298750410",
+        "e_8_298750411",
+        "e_8_298750412",
+        "e_8_298750413",
+        "e_8_298750414",
+        "e_8_298750415",
+        "e_8_298750416",
+        "e_8_298750417",
+        "e_8_298750418",
+        "e_8_298750419",
+        "e_8_298750420",
+        "e_8_298750421",
+        "e_8_298750422"
+      ],
+      "WeakReference": []
+    }
+  },
+  {
+    "QuestId": 298750005,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 298750005,
+      "DungeonId": 8,
+      "Type": 11,
+      "RegionId": 1,
+      "RoleId": "anke",
+      "Key": "4.0骰子玩法_全挑战检测",
+      "TidName": "Quest_298750005_QuestName_298_2",
+      "TidDesc": "Quest_298750005_QuestDesc_298_2",
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": [
+          {
+            "Type": "PreQuest",
+            "PreQuest": 298750001
+          }
+        ],
+        "Type": 1
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "FinishActions": [
+        {
+          "Name": "CommonTip",
+          "Params": {
+            "TipOption": {
+              "Type": 30,
+              "QuestType": "Activity",
+              "TipTextKey": "QuestFinishCommonTips"
+            }
+          },
+          "ActionGuid": "ed571994a72a4b6987c3a7be8df53461",
+          "Timeout": 10,
+          "ActionId": 3000006
+        }
+      ],
+      "Reference": [
+        "q_298750001"
+      ],
+      "WeakReference": [
+        "q_298750001"
+      ]
+    }
+  },
+  {
+    "QuestId": 298750006,
+    "Data": {
+      "ObjType": "Quest",
+      "Id": 298750006,
+      "DungeonId": 8,
+      "Type": 11,
+      "RegionId": 1,
+      "RoleId": "anke",
+      "Key": "4.0骰子玩法_引导任务解锁",
+      "TidName": "Quest_298750006_QuestName_298_1",
+      "TidDesc": "Quest_298750006_QuestDesc_298_1",
+      "OnlineType": "SingleHangUpOnline",
+      "IsAutoTrack": false,
+      "IsAutoCoverCurTrack": false,
+      "ProvideType": {
+        "Conditions": []
+      },
+      "DistributeType": "System",
+      "ActiveActions": [],
+      "FinishActions": [],
+      "Reference": [],
+      "WeakReference": [],
+      "Children": []
     }
   }
 ]

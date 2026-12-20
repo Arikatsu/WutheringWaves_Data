@@ -1,0 +1,2511 @@
+[
+  {
+    "Id": 50001,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 201
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 17,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "靶心猎手·I",
+    "EdTidSkillDesc": "· 剩余分数高于200分时，每回合必有2镖命中靶心。",
+    "TidSkillName": "DartSkill_50001_SkillName",
+    "TidSkillDesc": "DartSkill_50001_SkillDesc"
+  },
+  {
+    "Id": 750001,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 1,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 61
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 29,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "抹除优势·I",
+    "EdTidSkillDesc": "· 落后漂泊者60分以上时，每回合中必有1镖命中靶心。",
+    "TidSkillName": "DartSkill_750001_SkillName",
+    "TidSkillDesc": "DartSkill_750001_SkillDesc"
+  },
+  {
+    "Id": 750002,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 5,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "掌握先机·I",
+    "EdTidSkillDesc": "· 第1回合，必定有2镖命中靶心。",
+    "TidSkillName": "DartSkill_750002_SkillName",
+    "TidSkillDesc": "DartSkill_750002_SkillDesc"
+  },
+  {
+    "Id": 750003,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 42,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Le",
+                "Score": 150
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "淘金者巧技·I",
+    "EdTidSkillDesc": "· 第1回合，必定有2镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750003_SkillName",
+    "TidSkillDesc": "DartSkill_750003_SkillDesc"
+  },
+  {
+    "Id": 750004,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "TripleZoneHit",
+            "Probability": 50,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 47,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 101
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "致命追猎·I",
+    "EdTidSkillDesc": "· 剩余分数高于100分时，每回合中有50%概率同时扔出三镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750004_SkillName",
+    "TidSkillDesc": "DartSkill_750004_SkillDesc"
+  },
+  {
+    "Id": 750005,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerLastRoundScore",
+                "Compare": "Ge",
+                "Score": 149
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "无餍之欲·I",
+    "EdTidSkillDesc": "· 漂泊者获得帽子戏法时，本回合必定命中上回合漂泊者命中的区域。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750005_SkillName",
+    "TidSkillDesc": "DartSkill_750005_SkillDesc"
+  },
+  {
+    "Id": 750006,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 5,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 2
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 5,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "掌握先机·II",
+    "EdTidSkillDesc": "· 第1回合，必定有2镖命中靶心。\r\n· 第2回合，必定有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750006_SkillName",
+    "TidSkillDesc": "DartSkill_750006_SkillDesc"
+  },
+  {
+    "Id": 750007,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "FirstRounds",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 5,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "掌握先机·III",
+    "EdTidSkillDesc": "· 前3回合，每回合必定有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750007_SkillName",
+    "TidSkillDesc": "DartSkill_750007_SkillDesc"
+  },
+  {
+    "Id": 750008,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 4
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "后发制人·I",
+    "EdTidSkillDesc": "· 第3-5回合，必定有2镖命中高分三倍区。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750008_SkillName",
+    "TidSkillDesc": "DartSkill_750008_SkillDesc"
+  },
+  {
+    "Id": 750009,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 4
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 6
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "后发制人·II",
+    "EdTidSkillDesc": "· 第4-6回合，必定有3镖命中高分三倍区。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750009_SkillName",
+    "TidSkillDesc": "DartSkill_750009_SkillDesc"
+  },
+  {
+    "Id": 750010,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 4
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 6
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 9,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "后发制人·III",
+    "EdTidSkillDesc": "· 第4-6回合，必定有3镖命中20的三倍区。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750010_SkillName",
+    "TidSkillDesc": "DartSkill_750010_SkillDesc"
+  },
+  {
+    "Id": 750011,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "弹性战术·I",
+    "EdTidSkillDesc": "· 奇数回合，必定有2镖命中靶心。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750011_SkillName",
+    "TidSkillDesc": "DartSkill_750011_SkillDesc"
+  },
+  {
+    "Id": 750012,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 1,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 2
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 1,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 4
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "弹性战术·II",
+    "EdTidSkillDesc": "· 奇数回合，必定有2镖命中靶心。\r\n· 偶数回合，必定有1镖命中高分三倍区。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750012_SkillName",
+    "TidSkillDesc": "DartSkill_750012_SkillDesc"
+  },
+  {
+    "Id": 750013,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 2
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 4
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 13,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "弹性战术·III",
+    "EdTidSkillDesc": "· 奇数回合，必定有2镖命中靶心。\r\n· 偶数回合，必定有2镖命中高分三倍区。\r\n· 剩余分值可以完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750013_SkillName",
+    "TidSkillDesc": "DartSkill_750013_SkillDesc"
+  },
+  {
+    "Id": 750014,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 301
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 17,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "靶心猎手·II",
+    "EdTidSkillDesc": "· 剩余分数高于300分时，每回合必有2镖命中靶心。",
+    "TidSkillName": "DartSkill_750014_SkillName",
+    "TidSkillDesc": "DartSkill_750014_SkillDesc"
+  },
+  {
+    "Id": 750015,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 401
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 17,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "靶心猎手·III",
+    "EdTidSkillDesc": "· 剩余分数高于400分时，每回合必有2镖命中靶心。",
+    "TidSkillName": "DartSkill_750015_SkillName",
+    "TidSkillDesc": "DartSkill_750015_SkillDesc"
+  },
+  {
+    "Id": 750016,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 200
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 21,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精准狙击·I",
+    "EdTidSkillDesc": "· 剩余分数高于200分时，每回合必有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750016_SkillName",
+    "TidSkillDesc": "DartSkill_750016_SkillDesc"
+  },
+  {
+    "Id": 750017,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 301
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 21,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精准狙击·II",
+    "EdTidSkillDesc": "· 剩余分数高于300分时，每回合必有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750017_SkillName",
+    "TidSkillDesc": "DartSkill_750017_SkillDesc"
+  },
+  {
+    "Id": 750018,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 401
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 21,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精准狙击·III",
+    "EdTidSkillDesc": "· 剩余分数高于400分时，每回合必有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750018_SkillName",
+    "TidSkillDesc": "DartSkill_750018_SkillDesc"
+  },
+  {
+    "Id": 750019,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreLe",
+                "Score": 199
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 25,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "迅速终结·I",
+    "EdTidSkillDesc": "· 剩余分数低于200分时，每回合必有3镖命中高分三倍区。\r\n· 剩余分值能够完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750019_SkillName",
+    "TidSkillDesc": "DartSkill_750019_SkillDesc"
+  },
+  {
+    "Id": 750020,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreLe",
+                "Score": 299
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 25,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "迅速终结·II",
+    "EdTidSkillDesc": "· 剩余分数低于300分时，每回合必有3镖命中高分三倍区。\r\n· 剩余分值能够完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750020_SkillName",
+    "TidSkillDesc": "DartSkill_750020_SkillDesc"
+  },
+  {
+    "Id": 750021,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreLe",
+                "Score": 399
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 25,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "迅速终结·III",
+    "EdTidSkillDesc": "· 剩余分数低于400分时，每回合必有3镖命中高分三倍区。\r\n· 剩余分值能够完镖时，必定能够投中。",
+    "TidSkillName": "DartSkill_750021_SkillName",
+    "TidSkillDesc": "DartSkill_750021_SkillDesc"
+  },
+  {
+    "Id": 750022,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 101
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 29,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "抹除优势·II",
+    "EdTidSkillDesc": "· 落后漂泊者100分以上时，每回合中必有2镖命中靶心。",
+    "TidSkillName": "DartSkill_750022_SkillName",
+    "TidSkillDesc": "DartSkill_750022_SkillDesc"
+  },
+  {
+    "Id": 750023,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 121
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 29,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "抹除优势·III",
+    "EdTidSkillDesc": "· 落后漂泊者120分以上时，每回合中必有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750023_SkillName",
+    "TidSkillDesc": "DartSkill_750023_SkillDesc"
+  },
+  {
+    "Id": 750024,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 1,
+            "Zones": [
+              {
+                "Type": "CenterBull"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Ge",
+                "Score": 99
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 33,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "战术规划·I",
+    "EdTidSkillDesc": "· 漂泊者剩余分值高于100分时，每回合中必有1镖命中靶心。",
+    "TidSkillName": "DartSkill_750024_SkillName",
+    "TidSkillDesc": "DartSkill_750024_SkillDesc"
+  },
+  {
+    "Id": 750025,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 1,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Ge",
+                "Score": 149
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 33,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "战术规划·II",
+    "EdTidSkillDesc": "· 漂泊者剩余分值高于150分时，每回合中必有1镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750025_SkillName",
+    "TidSkillDesc": "DartSkill_750025_SkillDesc"
+  },
+  {
+    "Id": 750026,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Ge",
+                "Score": 299
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 33,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "战术规划·III",
+    "EdTidSkillDesc": "· 漂泊者剩余分值高于300分时，每回合中必有2镖命中高分三倍区。",
+    "TidSkillName": "DartSkill_750026_SkillName",
+    "TidSkillDesc": "DartSkill_750026_SkillDesc"
+  },
+  {
+    "Id": 750027,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "SingleScore"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 1
+              },
+              {
+                "Type": "BehindScoreLe",
+                "Score": 69
+              },
+              {
+                "Type": "RemainScoreGe",
+                "Score": 61
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精确控制·I",
+    "EdTidSkillDesc": "· 落后漂泊者分值在1~70之间时，每回合中必有3镖命中单倍区。",
+    "TidSkillName": "DartSkill_750027_SkillName",
+    "TidSkillDesc": "DartSkill_750027_SkillDesc"
+  },
+  {
+    "Id": 750028,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "DoubleScore"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 1
+              },
+              {
+                "Type": "BehindScoreLe",
+                "Score": 49
+              },
+              {
+                "Type": "RemainScoreGe",
+                "Score": 61
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精确控制·II",
+    "EdTidSkillDesc": "· 落后漂泊者分值在1~50之间时，每回合中必有3镖命中双倍区。",
+    "TidSkillName": "DartSkill_750028_SkillName",
+    "TidSkillDesc": "DartSkill_750028_SkillDesc"
+  },
+  {
+    "Id": 750029,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "DoubleScore"
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 1
+              },
+              {
+                "Type": "BehindScoreLe",
+                "Score": 29
+              },
+              {
+                "Type": "RemainScoreGe",
+                "Score": 61
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitRemainScoreZone",
+            "Probability": 100
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "精确控制·III",
+    "EdTidSkillDesc": "· 落后漂泊者分值在1~30之间时，每回合中必有3镖命中双倍区。",
+    "TidSkillName": "DartSkill_750029_SkillName",
+    "TidSkillDesc": "DartSkill_750029_SkillDesc"
+  },
+  {
+    "Id": 750030,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "FirstRounds",
+                "Round": 2
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 42,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Le",
+                "Score": 150
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "淘金者巧技·II",
+    "EdTidSkillDesc": "· 前2回合，每回合必定有2镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750030_SkillName",
+    "TidSkillDesc": "DartSkill_750030_SkillDesc"
+  },
+  {
+    "Id": 750031,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 2,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              }
+            ]
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "FirstRounds",
+                "Round": 3
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 42,
+            "StateId": 1
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerRemainScore",
+                "Compare": "Le",
+                "Score": 150
+              }
+            ]
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "淘金者巧技·III",
+    "EdTidSkillDesc": "· 前3回合，每回合必定有2镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750031_SkillName",
+    "TidSkillDesc": "DartSkill_750031_SkillDesc"
+  },
+  {
+    "Id": 750032,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "TripleZoneHit",
+            "Probability": 65,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 47,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 151
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "致命追猎·II",
+    "EdTidSkillDesc": "· 剩余分数高于150分时，每回合中有65%概率同时扔出三镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750032_SkillName",
+    "TidSkillDesc": "DartSkill_750032_SkillDesc"
+  },
+  {
+    "Id": 750033,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "TripleZoneHit",
+            "Probability": 80,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 47,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RemainScoreGe",
+                "Score": 201
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "致命追猎·III",
+    "EdTidSkillDesc": "· 剩余分数高于200分时，每回合中有80%概率同时扔出三镖命中高分三倍区。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750033_SkillName",
+    "TidSkillDesc": "DartSkill_750033_SkillDesc"
+  },
+  {
+    "Id": 750034,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 1
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 3
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "RoundIndex",
+                "Round": 5
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerLastRoundScore",
+                "Compare": "Ge",
+                "Score": 149
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "无餍之欲·II",
+    "EdTidSkillDesc": "· 第1/3/5回合中，必定命中漂泊者上次命中的区域。\r\n· 漂泊者获得帽子戏法时，本回合必定命中上回合漂泊者命中的区域。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750034_SkillName",
+    "TidSkillDesc": "DartSkill_750034_SkillDesc"
+  },
+  {
+    "Id": 750035,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HitZoneTimes",
+            "HitTimes": 3,
+            "Zones": [
+              {
+                "Type": "TripleScore",
+                "Score": 20
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 19
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 18
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 17
+              },
+              {
+                "Type": "TripleScore",
+                "Score": 16
+              }
+            ]
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "BehindScoreGe",
+                "Score": 61
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitPlayerLastZone",
+            "HitTimes": 3
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 52,
+            "StateId": 1
+          },
+          "ConditionGroup": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "PlayerLastRoundScore",
+                "Compare": "Ge",
+                "Score": 149
+              }
+            ]
+          }
+        },
+        {
+          "Result": {
+            "Type": "HitNoScore"
+          }
+        },
+        {
+          "Result": {
+            "Type": "BlockFinishRoute",
+            "ZoneCount": 3
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "无餍之欲·III",
+    "EdTidSkillDesc": "· 落后漂泊者60分以上时，本回合必有3镖命中高分三倍区。\r\n· 漂泊者获得帽子戏法时，本回合必定命中上回合漂泊者命中的区域。\r\n· 封锁投中时的区域，下轮漂泊者投中时不得分。",
+    "TidSkillName": "DartSkill_750035_SkillName",
+    "TidSkillDesc": "DartSkill_750035_SkillDesc"
+  },
+  {
+    "Id": 750036,
+    "Skill": {
+      "Skills": [
+        {
+          "Result": {
+            "Type": "HoldBreath",
+            "Probability": 80,
+            "SpeedReducePercent": 50
+          },
+          "Bubble": {
+            "FlowListName": "剧情_飞镖玩法冒泡_姜晨",
+            "FlowId": 53,
+            "StateId": 1
+          }
+        }
+      ]
+    },
+    "EdTidSkillName": "全神贯注",
+    "EdTidSkillDesc": "· 每回合的三镖投掷中有几率触发其中一次投掷的QTE滑块速度变慢。",
+    "TidSkillName": "DartSkill_750036_SkillName",
+    "TidSkillDesc": "DartSkill_750036_SkillDesc"
+  }
+]

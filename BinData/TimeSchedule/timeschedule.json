@@ -401,11 +401,51 @@
   },
   {
     "Id": 700001,
-    "TimeScheduleTag": "测试用日程表",
+    "TimeScheduleTag": "闲逛测试",
+    "StartTime": "4:00",
+    "Position": [
+      -24420.740234375,
+      -125758.7109375,
+      0
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 700003,
+    "CommonBtOverride": "",
+    "SplineEntityUid": "e_100_284000005"
+  },
+  {
+    "Id": 700002,
+    "TimeScheduleTag": "闲逛测试",
+    "StartTime": "10:00",
+    "Position": [
+      -16185.759765625,
+      -125595.9140625,
+      15
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 0,
+    "CommonBtOverride": {
+      "CommonBtId": 284000000,
+      "OverridePlaceholders": [],
+      "ClientOverrideData": []
+    },
+    "SplineEntityUid": "e_100_284000006"
+  },
+  {
+    "Id": 750001,
+    "TimeScheduleTag": "测试日程表生成",
     "StartTime": "00:00",
     "Position": [
-      185590,
-      6750,
+      185470,
+      51950,
       20
     ],
     "Rotation": [
@@ -413,8 +453,92 @@
       0,
       0
     ],
-    "BehaviorTree": 700004,
+    "BehaviorTree": 750005,
     "CommonBtOverride": "",
-    "SplineEntityUid": "e_100_38700029"
+    "SplineEntityUid": "e_100_38750046"
+  },
+  {
+    "Id": 750002,
+    "TimeScheduleTag": "测试日程表生成",
+    "StartTime": "12:00",
+    "Position": [
+      186586.1875,
+      51882.3515625,
+      15
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 750005,
+    "CommonBtOverride": "",
+    "SplineEntityUid": "e_100_38750048"
+  },
+  {
+    "Id": 750003,
+    "TimeScheduleTag": "测试-生成",
+    "StartTime": "00:00",
+    "Position": [
+      126007.5625,
+      76770.96875,
+      15
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 750009,
+    "CommonBtOverride": {
+      "CommonBtId": 176750000,
+      "OverridePlaceholders": [],
+      "ClientOverrideData": []
+    },
+    "SplineEntityUid": "e_100_176750004"
+  },
+  {
+    "Id": 750004,
+    "TimeScheduleTag": "测试-生成",
+    "StartTime": "12:00",
+    "Position": [
+      130725.8984375,
+      76770.96875,
+      15
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 750010,
+    "CommonBtOverride": {
+      "CommonBtId": 176750001,
+      "OverridePlaceholders": [],
+      "ClientOverrideData": []
+    },
+    "SplineEntityUid": "e_100_176750002"
+  },
+  {
+    "Id": 750005,
+    "TimeScheduleTag": "测试-生成",
+    "StartTime": "18:00",
+    "Position": [
+      128146.78125,
+      79984.078125,
+      15
+    ],
+    "Rotation": [
+      0,
+      0,
+      0
+    ],
+    "BehaviorTree": 750011,
+    "CommonBtOverride": {
+      "CommonBtId": 176750002,
+      "OverridePlaceholders": [],
+      "ClientOverrideData": []
+    },
+    "SplineEntityUid": "e_100_176750003"
   }
 ]

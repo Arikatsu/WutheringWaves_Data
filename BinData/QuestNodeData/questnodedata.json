@@ -633955,7 +633955,8 @@
         },
         "Range": 150
       },
-      "FinishActions": [
+      "FinishActions": [],
+      "EnterActions": [
         {
           "Name": "UnlockEntity",
           "Params": {
@@ -633963,7 +633964,7 @@
               169700002
             ]
           },
-          "ActionGuid": "6bd47408130548e4870f1a9e4686d982",
+          "ActionGuid": "5d5e27a83a1c46619fdb16279e15279e",
           "ActionId": 3000002
         }
       ],
@@ -634107,16 +634108,7 @@
         "Range": 150
       },
       "EnterActions": [],
-      "FinishActions": [
-        {
-          "Name": "UnlockTeleportTrigger",
-          "Params": {
-            "TeleportId": 4027
-          },
-          "ActionGuid": "f68b4e1e474842329f7bafbfd5d44cd7",
-          "ActionId": 3000007
-        }
-      ],
+      "FinishActions": [],
       "RewardId": 44001,
       "ParentNodeId": 1
     }
@@ -984542,14 +984534,6 @@
       "EnterActions": [],
       "FinishActions": [
         {
-          "Name": "UnlockTeleportTrigger",
-          "Params": {
-            "TeleportId": 4028
-          },
-          "ActionGuid": "6641ed2f6b76404ba793a7fd264dce71",
-          "ActionId": 3000007
-        },
-        {
           "Name": "DestroyEntity",
           "Params": {
             "EntityIds": [
@@ -1095931,54 +1095915,91 @@
     }
   },
   {
-    "Key": "250000000_94",
+    "Key": "915800002_10",
     "Data": {
       "Type": "ChildQuest",
-      "Id": 94,
+      "Id": 10,
       "Desc": "",
       "Condition": {
-        "Type": "CheckConditionGroup",
-        "Condition": {
-          "Type": 0,
-          "Conditions": [
-            {
-              "Type": "CheckIsTargetHoldElementalBox",
-              "Target": {
-                "Type": "Player"
-              },
-              "IsHolding": true,
-              "TargetElementalType": "关卡.Common.匣子元素.水"
-            }
-          ]
+        "Type": "ReachArea",
+        "Pos": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Range": 500
+      },
+      "TidTip": "Quest_915800002_ChildQuestTip_915_7",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
         }
       },
-      "TidTip": "Quest_250000000_ChildQuestTip_250_142",
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "886000002_145",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 145,
+      "Desc": "",
+      "Condition": {
+        "Type": "ReachArea",
+        "Pos": {
+          "X": -1324.96,
+          "Y": 1326.86,
+          "Z": -7066.81
+        },
+        "Range": 500
+      },
+      "TidTip": "Quest_886000002_ChildQuestTip_886_142",
       "TrackTarget": {
         "TrackType": {
           "Type": "Locations",
           "Locations": [
             {
-              "X": 49030,
-              "Y": -9268,
-              "Z": 3388
+              "X": -1325,
+              "Y": 1326.9,
+              "Z": -7066.8,
+              "A": 0
             }
           ]
         }
       },
       "EnterActions": [
         {
-          "Name": "ChangeEntityState",
+          "Name": "MoveWithSpline",
           "Params": {
-            "Type": "Directly",
-            "EntityId": 250850134,
-            "State": "关卡.Common.状态.常态"
+            "MoveTarget": {
+              "Type": "Entity",
+              "EntityId": 886850029
+            },
+            "SplineEntityId": 886850030
           },
-          "ActionGuid": "3dfb8b61074b491291c584eca3295a78",
-          "ActionId": 3000016
+          "ActionGuid": "073fba75c9bd4de6babaec64e365c863",
+          "Async": true,
+          "ActionId": 3000098
+        },
+        {
+          "Name": "PlayFlow",
+          "Params": {
+            "FlowListName": "剧情_3_7_梦枢天罗",
+            "FlowId": 2,
+            "StateId": 14,
+            "FlowGuid": "79b06ca2e1c94fc68cd5c1ba99168c2c"
+          },
+          "ActionGuid": "f4130e9a254d47fd9616a9f5085dccc3",
+          "Async": true,
+          "ActionId": 3000099
         }
       ],
       "FinishActions": [],
-      "ParentNodeId": 23
+      "CustomIcon": 1025,
+      "ParentNodeId": 179
     }
   },
   {
@@ -1096222,6 +1096243,109 @@
     }
   },
   {
+    "Key": "269800000_71",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 71,
+      "Desc": "听听青彦的想法",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 269800006,
+            "Option": {
+              "Guid": "35fd5928dec64d7f810acf0308152a2f",
+              "Type": {
+                "Type": "Flow",
+                "Flow": {
+                  "FlowListName": "剧情_3_6_支线_定玄之外·其二",
+                  "FlowId": 2,
+                  "StateId": 1
+                }
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_269800000_InteractContent_164_2",
+              "Icon": "Dialog"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_269800000_ChildQuestTip_164_2",
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              269800006
+            ]
+          },
+          "ActionGuid": "68d68c0898b44c8193790656759c2a5e",
+          "ActionId": 3000015
+        },
+        {
+          "Name": "HideGroup",
+          "Params": {
+            "GroupKey": "q_269800000_DXZW2华院门前清",
+            "HideConfig": {
+              "Type": "SpecifyEntity",
+              "EntityIds": [
+                320751560,
+                320751571,
+                320751581
+              ]
+            },
+            "IsHidePasserByNpc": true
+          },
+          "ActionGuid": "43ae75fe068c4c34b9ce242b13f0e535",
+          "ActionId": 3000044
+        },
+        {
+          "Name": "AddPlayBubble",
+          "Params": {
+            "EntityIds": [
+              269800006
+            ],
+            "EnterRadius": 1000,
+            "LeaveRadius": 1500,
+            "Flow": {
+              "FlowListName": "剧情_3_6_支线_定玄之外·其二",
+              "FlowId": 1,
+              "StateId": 1
+            },
+            "WaitTime": 10
+          },
+          "ActionGuid": "50ab80cf1e234982b8ab0c6e6f9359f5",
+          "ActionId": 3000057
+        }
+      ],
+      "FinishActions": [
+        {
+          "Name": "ClearPlayBubble",
+          "Params": {
+            "EntityIds": [
+              269800006
+            ]
+          },
+          "ActionGuid": "6648407936a048a2a70634b6aa625040",
+          "ActionId": 3000058
+        }
+      ],
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            269800006
+          ]
+        }
+      },
+      "HideTip": true,
+      "ParentNodeId": 1
+    }
+  },
+  {
     "Key": "936000003_340",
     "Data": {
       "Type": "Sequence",
@@ -1096339,6 +1096463,25 @@
     }
   },
   {
+    "Key": "269800000_72",
+    "Data": {
+      "Type": "ParallelSelect",
+      "Count": 1,
+      "Id": 72,
+      "Desc": "",
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "269800000_73",
+    "Data": {
+      "Type": "AlwaysFalse",
+      "Id": 73,
+      "Desc": "",
+      "ParentNodeId": 72
+    }
+  },
+  {
     "Key": "886000002_147",
     "Data": {
       "Type": "ChildQuest",
@@ -1096374,213 +1096517,54 @@
     }
   },
   {
-    "Key": "886000002_145",
+    "Key": "250000000_94",
     "Data": {
       "Type": "ChildQuest",
-      "Id": 145,
+      "Id": 94,
       "Desc": "",
       "Condition": {
-        "Type": "ReachArea",
-        "Pos": {
-          "X": -1324.96,
-          "Y": 1326.86,
-          "Z": -7066.81
-        },
-        "Range": 500
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckIsTargetHoldElementalBox",
+              "Target": {
+                "Type": "Player"
+              },
+              "IsHolding": true,
+              "TargetElementalType": "关卡.Common.匣子元素.水"
+            }
+          ]
+        }
       },
-      "TidTip": "Quest_886000002_ChildQuestTip_886_142",
+      "TidTip": "Quest_250000000_ChildQuestTip_250_142",
       "TrackTarget": {
         "TrackType": {
           "Type": "Locations",
           "Locations": [
             {
-              "X": -1325,
-              "Y": 1326.9,
-              "Z": -7066.8,
-              "A": 0
+              "X": 49030,
+              "Y": -9268,
+              "Z": 3388
             }
           ]
         }
       },
       "EnterActions": [
         {
-          "Name": "MoveWithSpline",
+          "Name": "ChangeEntityState",
           "Params": {
-            "MoveTarget": {
-              "Type": "Entity",
-              "EntityId": 886850029
-            },
-            "SplineEntityId": 886850030
+            "Type": "Directly",
+            "EntityId": 250850134,
+            "State": "关卡.Common.状态.常态"
           },
-          "ActionGuid": "073fba75c9bd4de6babaec64e365c863",
-          "Async": true,
-          "ActionId": 3000098
-        },
-        {
-          "Name": "PlayFlow",
-          "Params": {
-            "FlowListName": "剧情_3_7_梦枢天罗",
-            "FlowId": 2,
-            "StateId": 14,
-            "FlowGuid": "79b06ca2e1c94fc68cd5c1ba99168c2c"
-          },
-          "ActionGuid": "f4130e9a254d47fd9616a9f5085dccc3",
-          "Async": true,
-          "ActionId": 3000099
+          "ActionGuid": "3dfb8b61074b491291c584eca3295a78",
+          "ActionId": 3000016
         }
       ],
       "FinishActions": [],
-      "CustomIcon": 1025,
-      "ParentNodeId": 179
-    }
-  },
-  {
-    "Key": "269800000_71",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 71,
-      "Desc": "听听青彦的想法",
-      "Condition": {
-        "Type": "DoInteract",
-        "AddOptions": [
-          {
-            "EntityId": 269800006,
-            "Option": {
-              "Guid": "35fd5928dec64d7f810acf0308152a2f",
-              "Type": {
-                "Type": "Flow",
-                "Flow": {
-                  "FlowListName": "剧情_3_6_支线_定玄之外·其二",
-                  "FlowId": 2,
-                  "StateId": 1
-                }
-              },
-              "DoIntactType": "Direct",
-              "OptionLockTypeList": [
-                "OnMotor"
-              ],
-              "TidContent": "Quest_269800000_InteractContent_164_2",
-              "Icon": "Dialog"
-            }
-          }
-        ]
-      },
-      "TidTip": "Quest_269800000_ChildQuestTip_164_2",
-      "EnterActions": [
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              269800006
-            ]
-          },
-          "ActionGuid": "68d68c0898b44c8193790656759c2a5e",
-          "ActionId": 3000015
-        },
-        {
-          "Name": "HideGroup",
-          "Params": {
-            "GroupKey": "q_269800000_DXZW2华院门前清",
-            "HideConfig": {
-              "Type": "SpecifyEntity",
-              "EntityIds": [
-                320751560,
-                320751571,
-                320751581
-              ]
-            },
-            "IsHidePasserByNpc": true
-          },
-          "ActionGuid": "43ae75fe068c4c34b9ce242b13f0e535",
-          "ActionId": 3000044
-        },
-        {
-          "Name": "AddPlayBubble",
-          "Params": {
-            "EntityIds": [
-              269800006
-            ],
-            "EnterRadius": 1000,
-            "LeaveRadius": 1500,
-            "Flow": {
-              "FlowListName": "剧情_3_6_支线_定玄之外·其二",
-              "FlowId": 1,
-              "StateId": 1
-            },
-            "WaitTime": 10
-          },
-          "ActionGuid": "50ab80cf1e234982b8ab0c6e6f9359f5",
-          "ActionId": 3000057
-        }
-      ],
-      "FinishActions": [
-        {
-          "Name": "ClearPlayBubble",
-          "Params": {
-            "EntityIds": [
-              269800006
-            ]
-          },
-          "ActionGuid": "6648407936a048a2a70634b6aa625040",
-          "ActionId": 3000058
-        }
-      ],
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Entities",
-          "EntityIds": [
-            269800006
-          ]
-        }
-      },
-      "HideTip": true,
-      "ParentNodeId": 1
-    }
-  },
-  {
-    "Key": "269800000_72",
-    "Data": {
-      "Type": "ParallelSelect",
-      "Count": 1,
-      "Id": 72,
-      "Desc": "",
-      "ParentNodeId": 1
-    }
-  },
-  {
-    "Key": "269800000_73",
-    "Data": {
-      "Type": "AlwaysFalse",
-      "Id": 73,
-      "Desc": "",
-      "ParentNodeId": 72
-    }
-  },
-  {
-    "Key": "915800002_10",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 10,
-      "Desc": "",
-      "Condition": {
-        "Type": "ReachArea",
-        "Pos": {
-          "X": 0,
-          "Y": 0,
-          "Z": 0
-        },
-        "Range": 500
-      },
-      "TidTip": "Quest_915800002_ChildQuestTip_915_7",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Locations",
-          "Locations": []
-        }
-      },
-      "EnterActions": [],
-      "FinishActions": [],
-      "ParentNodeId": 1
+      "ParentNodeId": 23
     }
   },
   {
@@ -1099014,11 +1098998,6 @@
               "HideRangeEntities": [],
               "ExcludeEntities": [],
               "ExcludeLevelPlays": [],
-              "AppendEntities": [
-                150750764,
-                150750765,
-                150750766
-              ],
               "AppendLevelPlays": [
                 176750001,
                 150750020
@@ -1104653,136 +1104632,6 @@
     }
   },
   {
-    "Key": "261000000_82",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 82,
-      "Desc": "三层",
-      "Condition": {
-        "Type": "DoInteract",
-        "AddOptions": [
-          {
-            "EntityId": 261850356,
-            "Option": {
-              "Guid": "5673e9c6b21b4395840753d0f5d72cbf",
-              "Type": {
-                "Type": "Flow",
-                "Flow": {
-                  "FlowListName": "剧情_3_7_二级POI_烬心域",
-                  "FlowId": 59,
-                  "StateId": 1
-                }
-              },
-              "DoIntactType": "Direct",
-              "OptionLockTypeList": [
-                "OnMotor"
-              ],
-              "TidContent": "Quest_261000000_InteractContent_261_1"
-            }
-          }
-        ]
-      },
-      "TidTip": "Quest_261000000_ChildQuestTip_261_96",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Entities",
-          "EntityIds": [
-            261850356
-          ]
-        }
-      },
-      "EnterActions": [
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              261850356
-            ]
-          },
-          "ActionGuid": "f140b1905ab042f89e8039a2f5c482f1",
-          "ActionId": 3000120
-        },
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              261850448,
-              261850449,
-              261850450,
-              261850451,
-              261850452,
-              261850453,
-              261850454,
-              261850455
-            ]
-          },
-          "ActionGuid": "4977b18bbc3c47edb7121c0ac5100885",
-          "ActionId": 3000121
-        },
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              261850348,
-              261850349,
-              261850350,
-              261850351
-            ]
-          },
-          "ActionGuid": "3b95d70910e04f349940bf88fbe7e2a8",
-          "ActionId": 3000122
-        },
-        {
-          "Name": "PlayFlow",
-          "Params": {
-            "FlowListName": "剧情_3_7_二级POI_烬心域",
-            "FlowId": 56,
-            "StateId": 1
-          },
-          "ActionGuid": "3940dc12254842e2af1145aee96b521e",
-          "ActionId": 3000123
-        },
-        {
-          "Name": "DestroyEntity",
-          "Params": {
-            "EntityIds": [
-              261850348,
-              261850349,
-              261850350,
-              261850351
-            ]
-          },
-          "ActionGuid": "dbeca962bf34413e8476ed27b7dbbd6d",
-          "ActionId": 3000124
-        },
-        {
-          "Name": "PlayFlow",
-          "Params": {
-            "FlowListName": "剧情_3_7_二级POI_烬心域",
-            "FlowId": 57,
-            "StateId": 1
-          },
-          "ActionGuid": "66e5e2649b024625a01c8c9a7e9707f3",
-          "Async": false,
-          "ActionId": 3000127
-        },
-        {
-          "Name": "PlayFlow",
-          "Params": {
-            "FlowListName": "剧情_3_7_二级POI_烬心域",
-            "FlowId": 57,
-            "StateId": 2
-          },
-          "ActionGuid": "ced2f100545c49afaba98354ff76137f",
-          "Async": true,
-          "ActionId": 3000272
-        }
-      ],
-      "FinishActions": [],
-      "ParentNodeId": 45
-    }
-  },
-  {
     "Key": "250000000_104",
     "Data": {
       "Type": "ChildQuest",
@@ -1105182,6 +1105031,136 @@
         }
       ],
       "ParentNodeId": 168
+    }
+  },
+  {
+    "Key": "261000000_82",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 82,
+      "Desc": "三层",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 261850356,
+            "Option": {
+              "Guid": "5673e9c6b21b4395840753d0f5d72cbf",
+              "Type": {
+                "Type": "Flow",
+                "Flow": {
+                  "FlowListName": "剧情_3_7_二级POI_烬心域",
+                  "FlowId": 59,
+                  "StateId": 1
+                }
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_261000000_InteractContent_261_1"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_261000000_ChildQuestTip_261_96",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            261850356
+          ]
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              261850356
+            ]
+          },
+          "ActionGuid": "f140b1905ab042f89e8039a2f5c482f1",
+          "ActionId": 3000120
+        },
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              261850448,
+              261850449,
+              261850450,
+              261850451,
+              261850452,
+              261850453,
+              261850454,
+              261850455
+            ]
+          },
+          "ActionGuid": "4977b18bbc3c47edb7121c0ac5100885",
+          "ActionId": 3000121
+        },
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              261850348,
+              261850349,
+              261850350,
+              261850351
+            ]
+          },
+          "ActionGuid": "3b95d70910e04f349940bf88fbe7e2a8",
+          "ActionId": 3000122
+        },
+        {
+          "Name": "PlayFlow",
+          "Params": {
+            "FlowListName": "剧情_3_7_二级POI_烬心域",
+            "FlowId": 56,
+            "StateId": 1
+          },
+          "ActionGuid": "3940dc12254842e2af1145aee96b521e",
+          "ActionId": 3000123
+        },
+        {
+          "Name": "DestroyEntity",
+          "Params": {
+            "EntityIds": [
+              261850348,
+              261850349,
+              261850350,
+              261850351
+            ]
+          },
+          "ActionGuid": "dbeca962bf34413e8476ed27b7dbbd6d",
+          "ActionId": 3000124
+        },
+        {
+          "Name": "PlayFlow",
+          "Params": {
+            "FlowListName": "剧情_3_7_二级POI_烬心域",
+            "FlowId": 57,
+            "StateId": 1
+          },
+          "ActionGuid": "66e5e2649b024625a01c8c9a7e9707f3",
+          "Async": false,
+          "ActionId": 3000127
+        },
+        {
+          "Name": "PlayFlow",
+          "Params": {
+            "FlowListName": "剧情_3_7_二级POI_烬心域",
+            "FlowId": 57,
+            "StateId": 2
+          },
+          "ActionGuid": "ced2f100545c49afaba98354ff76137f",
+          "Async": true,
+          "ActionId": 3000272
+        }
+      ],
+      "FinishActions": [],
+      "ParentNodeId": 45
     }
   },
   {
@@ -1127331,6 +1127310,87 @@
     }
   },
   {
+    "Key": "282850000_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "282850000_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "朝月会结束",
+      "Condition": {
+        "Type": "CompareVar",
+        "Count": 0,
+        "Conditions": [
+          {
+            "Var1": {
+              "Type": "Boolean",
+              "Source": "Global",
+              "Keyword": "3_7是否隐藏旧园林区NPC"
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Boolean",
+              "Source": "Constant",
+              "Value": true
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_282850000_ChildQuestTip_282_2",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              282850038,
+              282850021
+            ]
+          },
+          "ActionGuid": "b6efb20d07c44b38bfae67b8284a3796",
+          "ActionId": 3000007
+        }
+      ],
+      "FinishActions": [
+        {
+          "Name": "DestroyEntity",
+          "Params": {
+            "EntityIds": [
+              282850038,
+              282850021
+            ]
+          },
+          "ActionGuid": "dbd7c3d009b2482ba86e1b04547ad9aa",
+          "ActionId": 3000008
+        }
+      ],
+      "HideUi": true,
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "282850000_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
     "Key": "250850000_257",
     "Data": {
       "Type": "ChildQuest",
@@ -1127721,87 +1127781,6 @@
     }
   },
   {
-    "Key": "282850000_1",
-    "Data": {
-      "Type": "Sequence",
-      "Id": 1,
-      "Desc": "",
-      "ParentNodeId": 0
-    }
-  },
-  {
-    "Key": "282850000_2",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 2,
-      "Desc": "朝月会结束",
-      "Condition": {
-        "Type": "CompareVar",
-        "Count": 0,
-        "Conditions": [
-          {
-            "Var1": {
-              "Type": "Boolean",
-              "Source": "Global",
-              "Keyword": "3_7是否隐藏旧园林区NPC"
-            },
-            "Compare": "Eq",
-            "Var2": {
-              "Type": "Boolean",
-              "Source": "Constant",
-              "Value": true
-            }
-          }
-        ]
-      },
-      "TidTip": "Quest_282850000_ChildQuestTip_282_2",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Locations",
-          "Locations": []
-        }
-      },
-      "EnterActions": [
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              282850038,
-              282850021
-            ]
-          },
-          "ActionGuid": "b6efb20d07c44b38bfae67b8284a3796",
-          "ActionId": 3000007
-        }
-      ],
-      "FinishActions": [
-        {
-          "Name": "DestroyEntity",
-          "Params": {
-            "EntityIds": [
-              282850038,
-              282850021
-            ]
-          },
-          "ActionGuid": "dbd7c3d009b2482ba86e1b04547ad9aa",
-          "ActionId": 3000008
-        }
-      ],
-      "HideUi": true,
-      "ParentNodeId": 1
-    }
-  },
-  {
-    "Key": "282850000_3",
-    "Data": {
-      "Type": "QuestSucceed",
-      "Id": 3,
-      "Desc": "",
-      "FinishActions": [],
-      "ParentNodeId": 1
-    }
-  },
-  {
     "Key": "250000000_150",
     "Data": {
       "Type": "ChildQuest",
@@ -1128110,6 +1128089,115 @@
     }
   },
   {
+    "Key": "923000000_616",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 616,
+      "Desc": "【战斗】飞梭残骸怪群",
+      "Condition": {
+        "Type": "Kill",
+        "ExistTargets": [],
+        "TargetsToAwake": [
+          923850091,
+          923850092,
+          923850093,
+          923850094
+        ]
+      },
+      "TidTip": "Quest_923000000_ChildQuestTip_923_111",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": [
+            {
+              "X": 55106,
+              "Y": -54039,
+              "Z": -5275
+            }
+          ]
+        },
+        "Range": 2000
+      },
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              265850700
+            ]
+          },
+          "ActionGuid": "532820ee58d348d8a8448abc6612cf6c",
+          "ActionId": 3000429
+        },
+        {
+          "Name": "PlayFlow",
+          "Params": {
+            "FlowListName": "剧情_3_7_一级POI_愧心域",
+            "FlowId": 40,
+            "StateId": 1
+          },
+          "ActionGuid": "4aa7372a83be4448af259d47a8cc1737",
+          "ActionId": 3000041,
+          "Async": true
+        },
+        {
+          "Name": "AdjustPlayerCamera",
+          "Params": {
+            "Option": {
+              "Type": "关卡.Common.镜头调整",
+              "Priority": 100,
+              "FadeInTime": 1.5,
+              "FadeOutTime": 0.5,
+              "ArmLength": 1200,
+              "MinumArmLength": 1200,
+              "MaxiumArmLength": 1200,
+              "Offset": {
+                "Z": 100
+              },
+              "Fov": 75,
+              "OverlayArmLength": 0
+            }
+          },
+          "ActionGuid": "5414e6225d164fdd8cf169179dfb24c5",
+          "Timeout": 1.5,
+          "ActionId": 3000048
+        },
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              265850736
+            ]
+          },
+          "ActionGuid": "f0d55acecec5425ebd661cf2bc90eab2",
+          "ActionId": 3000493
+        },
+        {
+          "Name": "ChangeEntityState",
+          "Params": {
+            "Type": "Directly",
+            "EntityId": 265850737,
+            "State": "关卡.Common.状态.激活"
+          },
+          "ActionGuid": "592fbfea51394594a14ebcd8fe7a1db1",
+          "ActionId": 3000495
+        },
+        {
+          "Name": "DestroyEntity",
+          "Params": {
+            "EntityIds": [
+              265850706
+            ]
+          },
+          "ActionGuid": "72058f68dd66476eae6ea3ab091e8904",
+          "ActionId": 3000190
+        }
+      ],
+      "FinishActions": [],
+      "ParentNodeId": 622
+    }
+  },
+  {
     "Key": "239850000_45",
     "Data": {
       "Type": "ChildQuest",
@@ -1128242,115 +1128330,6 @@
         }
       ],
       "ParentNodeId": 17
-    }
-  },
-  {
-    "Key": "923000000_616",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 616,
-      "Desc": "【战斗】飞梭残骸怪群",
-      "Condition": {
-        "Type": "Kill",
-        "ExistTargets": [],
-        "TargetsToAwake": [
-          923850091,
-          923850092,
-          923850093,
-          923850094
-        ]
-      },
-      "TidTip": "Quest_923000000_ChildQuestTip_923_111",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Locations",
-          "Locations": [
-            {
-              "X": 55106,
-              "Y": -54039,
-              "Z": -5275
-            }
-          ]
-        },
-        "Range": 2000
-      },
-      "EnterActions": [
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              265850700
-            ]
-          },
-          "ActionGuid": "532820ee58d348d8a8448abc6612cf6c",
-          "ActionId": 3000429
-        },
-        {
-          "Name": "PlayFlow",
-          "Params": {
-            "FlowListName": "剧情_3_7_一级POI_愧心域",
-            "FlowId": 40,
-            "StateId": 1
-          },
-          "ActionGuid": "4aa7372a83be4448af259d47a8cc1737",
-          "ActionId": 3000041,
-          "Async": true
-        },
-        {
-          "Name": "AdjustPlayerCamera",
-          "Params": {
-            "Option": {
-              "Type": "关卡.Common.镜头调整",
-              "Priority": 100,
-              "FadeInTime": 1.5,
-              "FadeOutTime": 0.5,
-              "ArmLength": 1200,
-              "MinumArmLength": 1200,
-              "MaxiumArmLength": 1200,
-              "Offset": {
-                "Z": 100
-              },
-              "Fov": 75,
-              "OverlayArmLength": 0
-            }
-          },
-          "ActionGuid": "5414e6225d164fdd8cf169179dfb24c5",
-          "Timeout": 1.5,
-          "ActionId": 3000048
-        },
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              265850736
-            ]
-          },
-          "ActionGuid": "f0d55acecec5425ebd661cf2bc90eab2",
-          "ActionId": 3000493
-        },
-        {
-          "Name": "ChangeEntityState",
-          "Params": {
-            "Type": "Directly",
-            "EntityId": 265850737,
-            "State": "关卡.Common.状态.激活"
-          },
-          "ActionGuid": "592fbfea51394594a14ebcd8fe7a1db1",
-          "ActionId": 3000495
-        },
-        {
-          "Name": "DestroyEntity",
-          "Params": {
-            "EntityIds": [
-              265850706
-            ]
-          },
-          "ActionGuid": "72058f68dd66476eae6ea3ab091e8904",
-          "ActionId": 3000190
-        }
-      ],
-      "FinishActions": [],
-      "ParentNodeId": 622
     }
   },
   {
@@ -1150104,6 +1150083,31 @@
           "ActionId": 3000401
         }
       ],
+      "FixProcessor": {
+        "FixActions": [
+          {
+            "Timing": "OnProgress",
+            "Condition": {
+              "Type": 0,
+              "Conditions": [
+                {
+                  "Type": "CheckDungeonFinish",
+                  "DungeonId": 20201511
+                }
+              ]
+            },
+            "ThenActions": [
+              {
+                "Name": "FinishCondition",
+                "Params": {},
+                "ActionGuid": "07a171d3e31c482c8bd861a97e70a613",
+                "ActionId": 3000397
+              }
+            ],
+            "Period": true
+          }
+        ]
+      },
       "ParentNodeId": 71
     }
   },
@@ -1174449,7 +1174453,6 @@
           "ActionId": 3000140
         }
       ],
-      "ShowTipBeforeEnterActions": true,
       "ParentNodeId": 447
     }
   },
@@ -1189219,164 +1189222,6 @@
     }
   },
   {
-    "Key": "237700000_1",
-    "Data": {
-      "Type": "Sequence",
-      "Id": 1,
-      "Desc": "",
-      "ParentNodeId": 0
-    }
-  },
-  {
-    "Key": "237700000_2",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 2,
-      "Desc": "",
-      "Condition": {
-        "Type": "ReadPhoneMessage",
-        "PhoneMessageId": 38011,
-        "ProgressType": {
-          "Type": "CompleteMessage"
-        }
-      },
-      "TidTip": "Quest_237700000_ChildQuestTip_237_1",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Locations",
-          "Locations": []
-        }
-      },
-      "EnterActions": [
-        {
-          "Name": "PhoneSystemInteract",
-          "Params": {
-            "InteractType": {
-              "Type": "SendPhoneMessage",
-              "PhoneRecordActionConfig": {
-                "PhoneMessageId": 38011
-              }
-            }
-          },
-          "ActionGuid": "65b0ac23bbc24920826131440ffdcbea",
-          "ActionId": 3000002
-        }
-      ],
-      "FinishActions": [],
-      "TrackCustomBoard": {
-        "TrackPhoneMessageBoard": {
-          "PhoneMessageId": 38011
-        }
-      },
-      "RewardId": 44001,
-      "ParentNodeId": 1
-    }
-  },
-  {
-    "Key": "237700000_3",
-    "Data": {
-      "Type": "QuestSucceed",
-      "Id": 3,
-      "Desc": "",
-      "FinishActions": [],
-      "ParentNodeId": 1
-    }
-  },
-  {
-    "Key": "168700004_8",
-    "Data": {
-      "Type": "ChildQuest",
-      "Id": 8,
-      "Desc": "交互棠宁二次确认框",
-      "Condition": {
-        "Type": "DoInteract",
-        "AddOptions": [
-          {
-            "EntityId": 168700001,
-            "Option": {
-              "Guid": "dc025ad641424e8f80bdf581763a1904",
-              "Type": {
-                "Type": "Actions",
-                "Actions": [
-                  {
-                    "Name": "OpenSystemBoardWithReturn",
-                    "Params": {
-                      "SystemType": {
-                        "Type": "ConfirmBox2",
-                        "Id": 600,
-                        "ReturnVar": {
-                          "Type": "Int",
-                          "Source": "Global",
-                          "Keyword": "3_8_朝月会结束确认"
-                        }
-                      }
-                    },
-                    "ActionId": 3000001
-                  }
-                ]
-              },
-              "DoIntactType": "Direct",
-              "OptionLockTypeList": [
-                "OnMotor"
-              ]
-            }
-          }
-        ]
-      },
-      "TidTip": "Quest_168700004_ChildQuestTip_168_6",
-      "TrackTarget": {
-        "TrackType": {
-          "Type": "Entities",
-          "EntityIds": [
-            168700001
-          ]
-        }
-      },
-      "EnterActions": [
-        {
-          "Name": "AwakeEntity",
-          "Params": {
-            "EntityIds": [
-              168700001
-            ]
-          },
-          "ActionGuid": "3c892af3f86a445ba5e7354b271517f9",
-          "ActionId": 3000008
-        }
-      ],
-      "FinishActions": [],
-      "ParentNodeId": 14
-    }
-  },
-  {
-    "Key": "168700004_14",
-    "Data": {
-      "Type": "Repeater",
-      "Id": 14,
-      "Desc": "",
-      "ExitCondition": {
-        "Type": 0,
-        "Conditions": [
-          {
-            "Type": "CompareVar",
-            "Var1": {
-              "Type": "Int",
-              "Source": "Global",
-              "Keyword": "3_8_朝月会结束确认"
-            },
-            "Compare": "Eq",
-            "Var2": {
-              "Type": "Int",
-              "Source": "Constant",
-              "Value": 1
-            }
-          }
-        ]
-      },
-      "ParentNodeId": 1
-    }
-  },
-  {
     "Key": "456700000_5",
     "Data": {
       "Type": "ConditionSelector",
@@ -1189446,6 +1189291,70 @@
     }
   },
   {
+    "Key": "237700000_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "237700000_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "",
+      "Condition": {
+        "Type": "ReadPhoneMessage",
+        "PhoneMessageId": 38011,
+        "ProgressType": {
+          "Type": "CompleteMessage"
+        }
+      },
+      "TidTip": "Quest_237700000_ChildQuestTip_237_1",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "PhoneSystemInteract",
+          "Params": {
+            "InteractType": {
+              "Type": "SendPhoneMessage",
+              "PhoneRecordActionConfig": {
+                "PhoneMessageId": 38011
+              }
+            }
+          },
+          "ActionGuid": "65b0ac23bbc24920826131440ffdcbea",
+          "ActionId": 3000002
+        }
+      ],
+      "FinishActions": [],
+      "TrackCustomBoard": {
+        "TrackPhoneMessageBoard": {
+          "PhoneMessageId": 38011
+        }
+      },
+      "RewardId": 44001,
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "237700000_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
     "Key": "456700000_10",
     "Data": {
       "Type": "Sequence",
@@ -1189503,6 +1189412,2626 @@
       "EnterActions": [],
       "FinishActions": [],
       "ParentNodeId": 10
+    }
+  },
+  {
+    "Key": "244750001_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "244750001_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "测试前",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 244750001,
+            "Option": {
+              "Guid": "7ebc4aafd53347408103e8db82c46dc4",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "PlayFlow",
+                    "Params": {
+                      "FlowListName": "剧情_4_0_道馆引导任务",
+                      "FlowId": 2,
+                      "StateId": 1
+                    },
+                    "ActionGuid": "8b6c0af4367043aea759b6154f2e21e5",
+                    "ActionId": 3000004
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_244750001_InteractContent_244_1"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_244750001_ChildQuestTip_244_2",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            244750001
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "244750001_4",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 4,
+      "Desc": "进行挑战",
+      "Condition": {
+        "Type": "CheckEntityState",
+        "Conditions": [
+          {
+            "EntityId": 150750906,
+            "State": "关卡.Common.状态.完成"
+          }
+        ]
+      },
+      "TidTip": "Quest_244750001_ChildQuestTip_244_3",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": [
+            {
+              "X": 1207776.88,
+              "Y": -297116.44,
+              "Z": -56538.25
+            }
+          ]
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "ChangeEntityState",
+          "Params": {
+            "Type": "Directly",
+            "EntityId": 150751027,
+            "State": "关卡.Common.状态.常态"
+          },
+          "ActionGuid": "19084790cf91496c8cbaccb95aecc02d",
+          "ActionId": 3000002
+        }
+      ],
+      "FinishActions": [
+        {
+          "Name": "UnlockTeleportTrigger",
+          "Params": {
+            "TeleportId": 4029
+          },
+          "ActionGuid": "4efafc2df7ef4e939318b73b2a3e3237",
+          "ActionId": 3000010
+        }
+      ],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "244750001_5",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 5,
+      "Desc": "测试后",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 244750001,
+            "Option": {
+              "Guid": "345a916cc1b14ffbb165527e738a3b0c",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "PlayFlow",
+                    "Params": {
+                      "FlowListName": "剧情_4_0_道馆引导任务",
+                      "FlowId": 3,
+                      "StateId": 1
+                    },
+                    "ActionGuid": "3aa93d9da08541f595d04374480d1279",
+                    "ActionId": 3000003
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_244750001_InteractContent_244_2"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_244750001_ChildQuestTip_244_4",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            244750001
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "RewardId": 44001,
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "244750001_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750001_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "路线引导→共用三关→任务完成。",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "298750001_5",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 5,
+      "Desc": "首次选路；已有路线沿用。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 0
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "Sequence",
+            "Id": 6,
+            "Desc": "等待解锁并锁定路线。",
+            "Children": [
+              {
+                "Type": "ConditionSelector",
+                "Id": 8,
+                "Desc": "A优先；仅B满足走路线1。",
+                "PendingClientResults": true,
+                "Slots": [
+                  {
+                    "Condition": {
+                      "Type": 0,
+                      "Conditions": [
+                        {
+                          "Type": "CompareVar",
+                          "Var1": {
+                            "Type": "Int",
+                            "Source": "Constant",
+                            "Value": 0
+                          },
+                          "Compare": "Eq",
+                          "Var2": {
+                            "Type": "Int",
+                            "Source": "Constant",
+                            "Value": 1
+                          }
+                        }
+                      ]
+                    },
+                    "Node": {
+                      "Type": "Action",
+                      "Id": 9,
+                      "Desc": "锁定路线2：旧伊甸。",
+                      "Actions": [
+                        {
+                          "Name": "SetVar",
+                          "Params": {
+                            "VarLeft": {
+                              "Type": "Int",
+                              "Source": "Self",
+                              "Name": "引导路线"
+                            },
+                            "VarRight": {
+                              "Type": "Int",
+                              "Source": "Constant",
+                              "Value": 2
+                            }
+                          },
+                          "ActionGuid": "f3ae3d4f6a69455a95a134ff193d3a16",
+                          "ActionId": 3000009
+                        }
+                      ]
+                    }
+                  },
+                  {
+                    "Condition": {
+                      "Type": 0,
+                      "Conditions": [
+                        {
+                          "Type": "CompareQuestState",
+                          "QuestId": 298750006,
+                          "Compare": "Eq",
+                          "State": 3
+                        },
+                        {
+                          "Type": "CompareVar",
+                          "Var1": {
+                            "Type": "Int",
+                            "Source": "Constant",
+                            "Value": 0
+                          },
+                          "Compare": "Eq",
+                          "Var2": {
+                            "Type": "Int",
+                            "Source": "Constant",
+                            "Value": 0
+                          }
+                        }
+                      ]
+                    },
+                    "Node": {
+                      "Type": "Action",
+                      "Id": 10,
+                      "Desc": "锁定路线1：水牛岩。",
+                      "Actions": [
+                        {
+                          "Name": "SetVar",
+                          "Params": {
+                            "VarLeft": {
+                              "Type": "Int",
+                              "Source": "Self",
+                              "Name": "引导路线"
+                            },
+                            "VarRight": {
+                              "Type": "Int",
+                              "Source": "Constant",
+                              "Value": 1
+                            }
+                          },
+                          "ActionGuid": "c685ebc9f7b54f3291a991d1b4e51f96",
+                          "ActionId": 3000010
+                        }
+                      ]
+                    }
+                  }
+                ]
+              }
+            ]
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Ne",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 0
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 11,
+            "Desc": "校验已存路线为1或2。",
+            "Condition": {
+              "Type": "CheckConditionGroup",
+              "Condition": {
+                "Type": 1,
+                "Conditions": [
+                  {
+                    "Type": "CompareVar",
+                    "Var1": {
+                      "Type": "Int",
+                      "Source": "Self",
+                      "Name": "引导路线"
+                    },
+                    "Compare": "Eq",
+                    "Var2": {
+                      "Type": "Int",
+                      "Source": "Constant",
+                      "Value": 1
+                    }
+                  },
+                  {
+                    "Type": "CompareVar",
+                    "Var1": {
+                      "Type": "Int",
+                      "Source": "Self",
+                      "Name": "引导路线"
+                    },
+                    "Compare": "Eq",
+                    "Var2": {
+                      "Type": "Int",
+                      "Source": "Constant",
+                      "Value": 2
+                    }
+                  }
+                ]
+              }
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_9",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Locations",
+                "Locations": []
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        }
+      ],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750001_6",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 6,
+      "Desc": "等待解锁并锁定路线。",
+      "ParentNodeId": 5
+    }
+  },
+  {
+    "Key": "298750001_8",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 8,
+      "Desc": "A优先；仅B满足走路线1。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 0
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 1
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "Action",
+            "Id": 9,
+            "Desc": "锁定路线2：旧伊甸。",
+            "Actions": [
+              {
+                "Name": "SetVar",
+                "Params": {
+                  "VarLeft": {
+                    "Type": "Int",
+                    "Source": "Self",
+                    "Name": "引导路线"
+                  },
+                  "VarRight": {
+                    "Type": "Int",
+                    "Source": "Constant",
+                    "Value": 2
+                  }
+                },
+                "ActionGuid": "f3ae3d4f6a69455a95a134ff193d3a16",
+                "ActionId": 3000009
+              }
+            ]
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareQuestState",
+                "QuestId": 298750006,
+                "Compare": "Eq",
+                "State": 3
+              },
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 0
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 0
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "Action",
+            "Id": 10,
+            "Desc": "锁定路线1：水牛岩。",
+            "Actions": [
+              {
+                "Name": "SetVar",
+                "Params": {
+                  "VarLeft": {
+                    "Type": "Int",
+                    "Source": "Self",
+                    "Name": "引导路线"
+                  },
+                  "VarRight": {
+                    "Type": "Int",
+                    "Source": "Constant",
+                    "Value": 1
+                  }
+                },
+                "ActionGuid": "c685ebc9f7b54f3291a991d1b4e51f96",
+                "ActionId": 3000010
+              }
+            ]
+          }
+        }
+      ],
+      "ParentNodeId": 6
+    }
+  },
+  {
+    "Key": "298750001_9",
+    "Data": {
+      "Type": "Action",
+      "Id": 9,
+      "Desc": "锁定路线2：旧伊甸。",
+      "Actions": [
+        {
+          "Name": "SetVar",
+          "Params": {
+            "VarLeft": {
+              "Type": "Int",
+              "Source": "Self",
+              "Name": "引导路线"
+            },
+            "VarRight": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 2
+            }
+          },
+          "ActionGuid": "f3ae3d4f6a69455a95a134ff193d3a16",
+          "ActionId": 3000009
+        }
+      ],
+      "ParentNodeId": 8
+    }
+  },
+  {
+    "Key": "298750001_10",
+    "Data": {
+      "Type": "Action",
+      "Id": 10,
+      "Desc": "锁定路线1：水牛岩。",
+      "Actions": [
+        {
+          "Name": "SetVar",
+          "Params": {
+            "VarLeft": {
+              "Type": "Int",
+              "Source": "Self",
+              "Name": "引导路线"
+            },
+            "VarRight": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 1
+            }
+          },
+          "ActionGuid": "c685ebc9f7b54f3291a991d1b4e51f96",
+          "ActionId": 3000010
+        }
+      ],
+      "ParentNodeId": 8
+    }
+  },
+  {
+    "Key": "298750001_11",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 11,
+      "Desc": "校验已存路线为1或2。",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 1,
+          "Conditions": [
+            {
+              "Type": "CompareVar",
+              "Var1": {
+                "Type": "Int",
+                "Source": "Self",
+                "Name": "引导路线"
+              },
+              "Compare": "Eq",
+              "Var2": {
+                "Type": "Int",
+                "Source": "Constant",
+                "Value": 1
+              }
+            },
+            {
+              "Type": "CompareVar",
+              "Var1": {
+                "Type": "Int",
+                "Source": "Self",
+                "Name": "引导路线"
+              },
+              "Compare": "Eq",
+              "Var2": {
+                "Type": "Int",
+                "Source": "Constant",
+                "Value": 2
+              }
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_9",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 5
+    }
+  },
+  {
+    "Key": "298750001_12",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 12,
+      "Desc": "按已存路线执行飞讯与引导。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 2
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "Sequence",
+            "Id": 13,
+            "Desc": "路线2：旧伊甸真人NPC。",
+            "Children": [
+              {
+                "Type": "ChildQuest",
+                "Id": 39,
+                "Desc": "发送短信",
+                "Condition": {
+                  "Type": "CompareVar",
+                  "Count": 0,
+                  "Conditions": [
+                    {
+                      "Var1": {
+                        "Type": "Int",
+                        "Source": "Constant",
+                        "Value": 0
+                      },
+                      "Compare": "Eq",
+                      "Var2": {
+                        "Type": "Int",
+                        "Source": "Constant",
+                        "Value": 0
+                      }
+                    }
+                  ]
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_20",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Locations",
+                    "Locations": []
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": [
+                  {
+                    "Name": "PhoneSystemInteract",
+                    "Params": {
+                      "InteractType": {
+                        "Type": "SendPhoneMessage",
+                        "PhoneRecordActionConfig": {
+                          "PhoneMessageId": 40023
+                        }
+                      }
+                    },
+                    "ActionGuid": "a9f15626f07f4a448bea93b3c6104289",
+                    "ActionId": 3000013
+                  }
+                ]
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 14,
+                "Desc": "阅读短信",
+                "Condition": {
+                  "Type": "ReadPhoneMessage",
+                  "PhoneMessageId": 40023,
+                  "ProgressType": {
+                    "Type": "CompleteMessage"
+                  }
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_5",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Locations",
+                    "Locations": []
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": [],
+                "TrackCustomBoard": {
+                  "TrackPhoneMessageBoard": {
+                    "PhoneMessageId": 40023
+                  }
+                }
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 15,
+                "Desc": "到达旧伊甸娱乐区",
+                "Condition": {
+                  "Type": "CheckConditionGroup",
+                  "Condition": {
+                    "Type": 0,
+                    "Conditions": [
+                      {
+                        "Type": "CheckInRangeProperly",
+                        "RangeEntities": [
+                          298750451
+                        ],
+                        "InRange": true
+                      }
+                    ]
+                  }
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_6",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Entities",
+                    "EntityIds": [
+                      298750417
+                    ]
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": []
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 16,
+                "Desc": "和主理人交互完成",
+                "Condition": {
+                  "Type": "DoInteract",
+                  "AddOptions": [
+                    {
+                      "EntityId": 298750417,
+                      "Option": {
+                        "Guid": "318410c71eed448ea892dd2115528dec",
+                        "Type": {
+                          "Type": "Flow",
+                          "Flow": {
+                            "FlowListName": "剧情_4_0_骰子玩法引导任务",
+                            "FlowId": 3,
+                            "StateId": 1
+                          }
+                        },
+                        "DoIntactType": "Direct",
+                        "OptionLockTypeList": [
+                          "OnMotor"
+                        ],
+                        "TidContent": "Quest_298750001_InteractContent_298_2",
+                        "Icon": "Dialog"
+                      },
+                      "IsManualFinish": true
+                    }
+                  ]
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_7",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Locations",
+                    "Locations": []
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": []
+              }
+            ]
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 1
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "Sequence",
+            "Id": 17,
+            "Desc": "路线1：水牛酒吧全息NPC。",
+            "Children": [
+              {
+                "Type": "ChildQuest",
+                "Id": 38,
+                "Desc": "发送短信",
+                "Condition": {
+                  "Type": "CompareVar",
+                  "Count": 0,
+                  "Conditions": [
+                    {
+                      "Var1": {
+                        "Type": "Int",
+                        "Source": "Constant",
+                        "Value": 0
+                      },
+                      "Compare": "Eq",
+                      "Var2": {
+                        "Type": "Int",
+                        "Source": "Constant",
+                        "Value": 0
+                      }
+                    }
+                  ]
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_19",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Locations",
+                    "Locations": []
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": [
+                  {
+                    "Name": "PhoneSystemInteract",
+                    "Params": {
+                      "InteractType": {
+                        "Type": "SendPhoneMessage",
+                        "PhoneRecordActionConfig": {
+                          "PhoneMessageId": 40022
+                        }
+                      }
+                    },
+                    "ActionGuid": "047cf7f8ec9c4d73b19222059eeffde7",
+                    "ActionId": 3000005
+                  }
+                ]
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 2,
+                "Desc": "阅读短信后，唤醒全息NPC。",
+                "Condition": {
+                  "Type": "ReadPhoneMessage",
+                  "PhoneMessageId": 40022,
+                  "ProgressType": {
+                    "Type": "CompleteMessage"
+                  }
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_1",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Locations",
+                    "Locations": []
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": [
+                  {
+                    "Name": "AwakeEntity",
+                    "Params": {
+                      "EntityIds": [
+                        298750447,
+                        298750450
+                      ]
+                    },
+                    "ActionGuid": "a0e50990fe1644a7b87e01a94008cdda",
+                    "ActionId": 3000011
+                  }
+                ],
+                "TrackCustomBoard": {
+                  "TrackPhoneMessageBoard": {
+                    "PhoneMessageId": 40022
+                  }
+                }
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 3,
+                "Desc": "到达水牛酒吧1F",
+                "Condition": {
+                  "Type": "CheckConditionGroup",
+                  "Condition": {
+                    "Type": 0,
+                    "Conditions": [
+                      {
+                        "Type": "CheckInRangeProperly",
+                        "RangeEntities": [
+                          298750449
+                        ],
+                        "InRange": true
+                      }
+                    ]
+                  }
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_3",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Entities",
+                    "EntityIds": [
+                      298750447
+                    ]
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": []
+              },
+              {
+                "Type": "ChildQuest",
+                "Id": 18,
+                "Desc": "和投影NPC交互完成",
+                "Condition": {
+                  "Type": "DoInteract",
+                  "AddOptions": [
+                    {
+                      "EntityId": 298750447,
+                      "Option": {
+                        "Guid": "845914056b9542829b2d7cd2c2c3493e",
+                        "Type": {
+                          "Type": "Flow",
+                          "Flow": {
+                            "FlowListName": "剧情_4_0_骰子玩法引导任务",
+                            "FlowId": 2,
+                            "StateId": 1
+                          }
+                        },
+                        "DoIntactType": "Direct",
+                        "OptionLockTypeList": [
+                          "OnMotor"
+                        ],
+                        "TidContent": "Quest_298750001_InteractContent_298_1",
+                        "Icon": "Dialog"
+                      },
+                      "IsManualFinish": true
+                    }
+                  ]
+                },
+                "TidTip": "Quest_298750001_ChildQuestTip_298_4",
+                "TrackTarget": {
+                  "TrackType": {
+                    "Type": "Entities",
+                    "EntityIds": [
+                      298750447
+                    ]
+                  }
+                },
+                "EnterActions": [],
+                "FinishActions": []
+              }
+            ]
+          }
+        }
+      ],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750001_13",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 13,
+      "Desc": "路线2：旧伊甸真人NPC。",
+      "ParentNodeId": 12
+    }
+  },
+  {
+    "Key": "298750001_39",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 39,
+      "Desc": "发送短信",
+      "Condition": {
+        "Type": "CompareVar",
+        "Count": 0,
+        "Conditions": [
+          {
+            "Var1": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_20",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [
+        {
+          "Name": "PhoneSystemInteract",
+          "Params": {
+            "InteractType": {
+              "Type": "SendPhoneMessage",
+              "PhoneRecordActionConfig": {
+                "PhoneMessageId": 40023
+              }
+            }
+          },
+          "ActionGuid": "a9f15626f07f4a448bea93b3c6104289",
+          "ActionId": 3000013
+        }
+      ],
+      "ParentNodeId": 13
+    }
+  },
+  {
+    "Key": "298750001_14",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 14,
+      "Desc": "阅读短信",
+      "Condition": {
+        "Type": "ReadPhoneMessage",
+        "PhoneMessageId": 40023,
+        "ProgressType": {
+          "Type": "CompleteMessage"
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_5",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "TrackCustomBoard": {
+        "TrackPhoneMessageBoard": {
+          "PhoneMessageId": 40023
+        }
+      },
+      "ParentNodeId": 13
+    }
+  },
+  {
+    "Key": "298750001_15",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 15,
+      "Desc": "到达旧伊甸娱乐区",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckInRangeProperly",
+              "RangeEntities": [
+                298750451
+              ],
+              "InRange": true
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_6",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750417
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 13
+    }
+  },
+  {
+    "Key": "298750001_16",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 16,
+      "Desc": "和主理人交互完成",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750417,
+            "Option": {
+              "Guid": "318410c71eed448ea892dd2115528dec",
+              "Type": {
+                "Type": "Flow",
+                "Flow": {
+                  "FlowListName": "剧情_4_0_骰子玩法引导任务",
+                  "FlowId": 3,
+                  "StateId": 1
+                }
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_2",
+              "Icon": "Dialog"
+            },
+            "IsManualFinish": true
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_7",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 13
+    }
+  },
+  {
+    "Key": "298750001_17",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 17,
+      "Desc": "路线1：水牛酒吧全息NPC。",
+      "ParentNodeId": 12
+    }
+  },
+  {
+    "Key": "298750001_38",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 38,
+      "Desc": "发送短信",
+      "Condition": {
+        "Type": "CompareVar",
+        "Count": 0,
+        "Conditions": [
+          {
+            "Var1": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_19",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [
+        {
+          "Name": "PhoneSystemInteract",
+          "Params": {
+            "InteractType": {
+              "Type": "SendPhoneMessage",
+              "PhoneRecordActionConfig": {
+                "PhoneMessageId": 40022
+              }
+            }
+          },
+          "ActionGuid": "047cf7f8ec9c4d73b19222059eeffde7",
+          "ActionId": 3000005
+        }
+      ],
+      "ParentNodeId": 17
+    }
+  },
+  {
+    "Key": "298750001_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "阅读短信后，唤醒全息NPC。",
+      "Condition": {
+        "Type": "ReadPhoneMessage",
+        "PhoneMessageId": 40022,
+        "ProgressType": {
+          "Type": "CompleteMessage"
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_1",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              298750447,
+              298750450
+            ]
+          },
+          "ActionGuid": "a0e50990fe1644a7b87e01a94008cdda",
+          "ActionId": 3000011
+        }
+      ],
+      "TrackCustomBoard": {
+        "TrackPhoneMessageBoard": {
+          "PhoneMessageId": 40022
+        }
+      },
+      "ParentNodeId": 17
+    }
+  },
+  {
+    "Key": "298750001_3",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 3,
+      "Desc": "到达水牛酒吧1F",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckInRangeProperly",
+              "RangeEntities": [
+                298750449
+              ],
+              "InRange": true
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_3",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750447
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 17
+    }
+  },
+  {
+    "Key": "298750001_18",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 18,
+      "Desc": "和投影NPC交互完成",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750447,
+            "Option": {
+              "Guid": "845914056b9542829b2d7cd2c2c3493e",
+              "Type": {
+                "Type": "Flow",
+                "Flow": {
+                  "FlowListName": "剧情_4_0_骰子玩法引导任务",
+                  "FlowId": 2,
+                  "StateId": 1
+                }
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_1",
+              "Icon": "Dialog"
+            },
+            "IsManualFinish": true
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_4",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750447
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 17
+    }
+  },
+  {
+    "Key": "298750001_19",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 19,
+      "Desc": "共用三关；仅NPC交互按路线区分。",
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750001_20",
+    "Data": {
+      "Type": "ParallelSelect",
+      "Id": 20,
+      "Desc": "第一关：成功后结束入口循环。",
+      "Count": 1,
+      "ParentNodeId": 19
+    }
+  },
+  {
+    "Key": "298750001_21",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 21,
+      "Desc": "第一关成功；待填CheckDiceGameChallengeState（成功）。",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckDiceGameChallengeState",
+              "ChallengeId": 1106,
+              "ChallengeState": 2
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_10",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": false,
+      "HideTip": false,
+      "ParentNodeId": 20
+    }
+  },
+  {
+    "Key": "298750001_22",
+    "Data": {
+      "Type": "Repeater",
+      "Id": 22,
+      "Desc": "第一关入口循环；失败或退出可重进。",
+      "ParentNodeId": 20
+    }
+  },
+  {
+    "Key": "298750001_23",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 23,
+      "Desc": "已存路线：1全息，2真人。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 1
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 24,
+            "Desc": "投影NPC第一关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750447,
+                  "Option": {
+                    "Guid": "b6cd75a882b748d7b8cb701ba17fe279",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "29f5e000c7344d02b339d9baac4b15eb",
+                          "ActionId": 3000012
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_3"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_11",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750447
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 2
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 25,
+            "Desc": "主理人第一关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750417,
+                  "Option": {
+                    "Guid": "9ab71031d538413f8f347c293424f862",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "d33d340aa97f40bbbc73d9c9d1e5d587",
+                          "ActionId": 3000014
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_4"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_12",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750417
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        }
+      ],
+      "ParentNodeId": 22
+    }
+  },
+  {
+    "Key": "298750001_24",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 24,
+      "Desc": "投影NPC第一关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750447,
+            "Option": {
+              "Guid": "b6cd75a882b748d7b8cb701ba17fe279",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "29f5e000c7344d02b339d9baac4b15eb",
+                    "ActionId": 3000012
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_3"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_11",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750447
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 23
+    }
+  },
+  {
+    "Key": "298750001_25",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 25,
+      "Desc": "主理人第一关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750417,
+            "Option": {
+              "Guid": "9ab71031d538413f8f347c293424f862",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "d33d340aa97f40bbbc73d9c9d1e5d587",
+                    "ActionId": 3000014
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_4"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_12",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750417
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 23
+    }
+  },
+  {
+    "Key": "298750001_26",
+    "Data": {
+      "Type": "ParallelSelect",
+      "Id": 26,
+      "Desc": "第二关：成功后结束入口循环。",
+      "Count": 1,
+      "ParentNodeId": 19
+    }
+  },
+  {
+    "Key": "298750001_27",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 27,
+      "Desc": "第二关成功；待填CheckDiceGameChallengeState（成功）。",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckDiceGameChallengeState",
+              "ChallengeId": 1106,
+              "ChallengeState": 2
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_13",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": false,
+      "HideTip": false,
+      "ParentNodeId": 26
+    }
+  },
+  {
+    "Key": "298750001_28",
+    "Data": {
+      "Type": "Repeater",
+      "Id": 28,
+      "Desc": "第二关入口循环；失败或退出可重进。",
+      "ParentNodeId": 26
+    }
+  },
+  {
+    "Key": "298750001_29",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 29,
+      "Desc": "已存路线：1全息，2真人。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 1
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 30,
+            "Desc": "投影NPC第二关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750447,
+                  "Option": {
+                    "Guid": "a77e110d53344e21bd1bcc866fc931b0",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "cb09b7d0413d488b989ea1ccd6058f96",
+                          "ActionId": 3000015
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_5"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_14",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750447
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 2
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 31,
+            "Desc": "主理人第二关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750417,
+                  "Option": {
+                    "Guid": "b13e76122b0e4b34b579080a83a5f3e7",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "6e43316c6bea4cecb56d7278449e27d0",
+                          "ActionId": 3000017
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_7"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_15",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750417
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        }
+      ],
+      "ParentNodeId": 28
+    }
+  },
+  {
+    "Key": "298750001_30",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 30,
+      "Desc": "投影NPC第二关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750447,
+            "Option": {
+              "Guid": "a77e110d53344e21bd1bcc866fc931b0",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "cb09b7d0413d488b989ea1ccd6058f96",
+                    "ActionId": 3000015
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_5"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_14",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750447
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 29
+    }
+  },
+  {
+    "Key": "298750001_31",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 31,
+      "Desc": "主理人第二关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750417,
+            "Option": {
+              "Guid": "b13e76122b0e4b34b579080a83a5f3e7",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "6e43316c6bea4cecb56d7278449e27d0",
+                    "ActionId": 3000017
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_7"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_15",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750417
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 29
+    }
+  },
+  {
+    "Key": "298750001_32",
+    "Data": {
+      "Type": "ParallelSelect",
+      "Id": 32,
+      "Desc": "第三关：成功后结束入口循环。",
+      "Count": 1,
+      "ParentNodeId": 19
+    }
+  },
+  {
+    "Key": "298750001_33",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 33,
+      "Desc": "第三关成功；待填CheckDiceGameChallengeState（成功）。",
+      "Condition": {
+        "Type": "CheckConditionGroup",
+        "Condition": {
+          "Type": 0,
+          "Conditions": [
+            {
+              "Type": "CheckDiceGameChallengeState",
+              "ChallengeId": 1106,
+              "ChallengeState": 2
+            }
+          ]
+        }
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_16",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": false,
+      "HideTip": false,
+      "ParentNodeId": 32
+    }
+  },
+  {
+    "Key": "298750001_34",
+    "Data": {
+      "Type": "Repeater",
+      "Id": 34,
+      "Desc": "第三关入口循环；失败或退出可重进。",
+      "ParentNodeId": 32
+    }
+  },
+  {
+    "Key": "298750001_35",
+    "Data": {
+      "Type": "ConditionSelector",
+      "Id": 35,
+      "Desc": "已存路线：1全息，2真人。",
+      "PendingClientResults": true,
+      "Slots": [
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 1
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 36,
+            "Desc": "投影NPC第三关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750447,
+                  "Option": {
+                    "Guid": "03abd56378d14bbbab02db834eaa5c15",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "d7645f55594f465ab4d0ee13c314b350",
+                          "ActionId": 3000016
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_6"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_17",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750447
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        },
+        {
+          "Condition": {
+            "Type": 0,
+            "Conditions": [
+              {
+                "Type": "CompareVar",
+                "Var1": {
+                  "Type": "Int",
+                  "Source": "Self",
+                  "Name": "引导路线"
+                },
+                "Compare": "Eq",
+                "Var2": {
+                  "Type": "Int",
+                  "Source": "Constant",
+                  "Value": 2
+                }
+              }
+            ]
+          },
+          "Node": {
+            "Type": "ChildQuest",
+            "Id": 37,
+            "Desc": "主理人第三关",
+            "Condition": {
+              "Type": "DoInteract",
+              "AddOptions": [
+                {
+                  "EntityId": 298750417,
+                  "Option": {
+                    "Guid": "8e3a62e8b240409b9f8ac0443df74c03",
+                    "Type": {
+                      "Type": "Actions",
+                      "Actions": [
+                        {
+                          "Name": "OpenSystemBoard",
+                          "Params": {
+                            "SystemType": "PhantomBattleChallenge",
+                            "BoardId": 2008
+                          },
+                          "ActionGuid": "1afaed35501742cd81ce162e8731c644",
+                          "ActionId": 3000018
+                        }
+                      ]
+                    },
+                    "DoIntactType": "Direct",
+                    "OptionLockTypeList": [
+                      "OnMotor"
+                    ],
+                    "TidContent": "Quest_298750001_InteractContent_298_8"
+                  }
+                }
+              ]
+            },
+            "TidTip": "Quest_298750001_ChildQuestTip_298_18",
+            "TrackTarget": {
+              "TrackType": {
+                "Type": "Entities",
+                "EntityIds": [
+                  298750417
+                ]
+              }
+            },
+            "EnterActions": [],
+            "FinishActions": [],
+            "HideUi": true,
+            "HideTip": true
+          }
+        }
+      ],
+      "ParentNodeId": 34
+    }
+  },
+  {
+    "Key": "298750001_36",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 36,
+      "Desc": "投影NPC第三关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750447,
+            "Option": {
+              "Guid": "03abd56378d14bbbab02db834eaa5c15",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "d7645f55594f465ab4d0ee13c314b350",
+                    "ActionId": 3000016
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_6"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_17",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750447
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 35
+    }
+  },
+  {
+    "Key": "298750001_37",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 37,
+      "Desc": "主理人第三关",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 298750417,
+            "Option": {
+              "Guid": "8e3a62e8b240409b9f8ac0443df74c03",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoard",
+                    "Params": {
+                      "SystemType": "PhantomBattleChallenge",
+                      "BoardId": 2008
+                    },
+                    "ActionGuid": "1afaed35501742cd81ce162e8731c644",
+                    "ActionId": 3000018
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ],
+              "TidContent": "Quest_298750001_InteractContent_298_8"
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750001_ChildQuestTip_298_18",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            298750417
+          ]
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "HideUi": true,
+      "HideTip": true,
+      "ParentNodeId": 35
+    }
+  },
+  {
+    "Key": "298750001_4",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 4,
+      "Desc": "三关结束后完成；唤醒实体随任务清理。",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750002_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "298750002_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "",
+      "Condition": {
+        "Type": "ReachArea",
+        "Pos": {
+          "X": 0,
+          "Y": 0,
+          "Z": 0
+        },
+        "Range": 500
+      },
+      "TidTip": "Quest_298750002_ChildQuestTip_298_1",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750002_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750003_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "暂时现在这激活，等玩法树的条件都齐了换到玩法树里",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "298750003_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "唤醒旧伊甸主理人那一组",
+      "Condition": {
+        "Type": "CompareVar",
+        "Count": 0,
+        "Conditions": [
+          {
+            "Var1": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 1
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750003_ChildQuestTip_298_1",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              298750373,
+              298750374,
+              298750375,
+              298750376,
+              298750378,
+              298750379,
+              298750380,
+              298750381,
+              298750382,
+              298750383,
+              298750384,
+              298750385,
+              298750386,
+              298750387,
+              298750388,
+              298750389,
+              298750390,
+              298750391,
+              298750393,
+              298750394,
+              298750395,
+              298750396,
+              298750397,
+              298750398,
+              298750399,
+              298750400,
+              298750401,
+              298750402,
+              298750403,
+              298750404,
+              298750405,
+              298750406,
+              298750407,
+              298750408,
+              298750409,
+              298750410,
+              298750411,
+              298750412,
+              298750413,
+              298750414,
+              298750415,
+              298750416,
+              298750417,
+              298750418,
+              298750419,
+              298750420,
+              298750421,
+              298750422
+            ]
+          },
+          "ActionGuid": "9c3c252df02c45c4ad982f6cff2e8759",
+          "ActionId": 3000004
+        }
+      ],
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750003_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750005_1",
+    "Data": {
+      "Type": "Sequence",
+      "Id": 1,
+      "Desc": "",
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "298750005_2",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 2,
+      "Desc": "",
+      "Condition": {
+        "Type": "CompareVar",
+        "Count": 0,
+        "Conditions": [
+          {
+            "Var1": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 0
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_298750005_ChildQuestTip_298_2",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Locations",
+          "Locations": []
+        }
+      },
+      "EnterActions": [],
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750005_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "",
+      "FinishActions": [],
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "298750006_3",
+    "Data": {
+      "Type": "QuestSucceed",
+      "Id": 3,
+      "Desc": "记录在A未满足时已离开水牛岩（条件B完成），清理本任务唤醒的范围实体",
+      "FinishActions": [
+        {
+          "Name": "DestroyEntity",
+          "Params": {
+            "EntityIds": [],
+            "DelayDestroy": true
+          },
+          "ActionGuid": "c097795be05b42b6b2d9c55a807b9fbe",
+          "ActionId": 3000008
+        }
+      ],
+      "ParentNodeId": 0
+    }
+  },
+  {
+    "Key": "168700004_14",
+    "Data": {
+      "Type": "Repeater",
+      "Id": 14,
+      "Desc": "",
+      "MaxRepeatTimes": 10,
+      "ExitCondition": {
+        "Type": 0,
+        "Conditions": [
+          {
+            "Type": "CompareVar",
+            "Var1": {
+              "Type": "Int",
+              "Source": "Global",
+              "Keyword": "3_8_朝月会结束确认"
+            },
+            "Compare": "Eq",
+            "Var2": {
+              "Type": "Int",
+              "Source": "Constant",
+              "Value": 1
+            }
+          }
+        ]
+      },
+      "ParentNodeId": 1
+    }
+  },
+  {
+    "Key": "168700004_8",
+    "Data": {
+      "Type": "ChildQuest",
+      "Id": 8,
+      "Desc": "交互棠宁二次确认框",
+      "Condition": {
+        "Type": "DoInteract",
+        "AddOptions": [
+          {
+            "EntityId": 168700001,
+            "Option": {
+              "Guid": "dc025ad641424e8f80bdf581763a1904",
+              "Type": {
+                "Type": "Actions",
+                "Actions": [
+                  {
+                    "Name": "OpenSystemBoardWithReturn",
+                    "Params": {
+                      "SystemType": {
+                        "Type": "ConfirmBox2",
+                        "Id": 600,
+                        "ReturnVar": {
+                          "Type": "Int",
+                          "Source": "Global",
+                          "Keyword": "3_8_朝月会结束确认"
+                        }
+                      }
+                    },
+                    "ActionId": 3000001
+                  }
+                ]
+              },
+              "DoIntactType": "Direct",
+              "OptionLockTypeList": [
+                "OnMotor"
+              ]
+            }
+          }
+        ]
+      },
+      "TidTip": "Quest_168700004_ChildQuestTip_168_6",
+      "TrackTarget": {
+        "TrackType": {
+          "Type": "Entities",
+          "EntityIds": [
+            168700001
+          ]
+        }
+      },
+      "EnterActions": [
+        {
+          "Name": "AwakeEntity",
+          "Params": {
+            "EntityIds": [
+              168700001
+            ]
+          },
+          "ActionGuid": "3c892af3f86a445ba5e7354b271517f9",
+          "ActionId": 3000008
+        }
+      ],
+      "FinishActions": [],
+      "ParentNodeId": 14
     }
   }
 ]
